@@ -1,0 +1,43 @@
+# 2mm patch-level training dataloader configuration
+# Used for MIL training with 2mm tissue patches (AGGC2022 dataset)
+
+# Dataloader parameters
+batch_size: 1  # Recommended for MIL (each 2mm patch is a bag)
+num_workers: 4
+shuffle_train: true
+
+# Patch extraction parameters
+extract_mag: 20  # Magnification level
+unit_patch_size: 256  # Size of unit patches in pixels
+overlap: 0  # Overlap between patches
+patch_2mm_size: 4096  # Size of 2mm patch in pixels at 20x
+
+# H5 caching
+cache_h5: true  # Cache H5 files for faster iteration
+feature_key: "features"  # Key for features in H5 file
+
+# Pin memory for GPU transfer
+pin_memory: true
+
+# Data split column (in TSV)
+split_column: "fold_0"  # Column name for train/val/test splits
+train_split_name: "Training"
+val_split_name: "Validation"
+test_split_name: "Testing"
+
+# Required TSV columns (AGGC2022 format from aggc2022_labels.py)
+# Note: x_2mm, y_2mm are NOT in the TSV - they're stored in the H5 mapping files
+required_columns:
+  - "slide_id"
+  - "patch_2mm_idx"  # Index of the 2mm patch (maps to H5 file row)
+  - "label"          # Gleason grade (1-5)
+  - "fold_0"         # Train/Val/Test split
+  - "class_name"     # Optional: Stroma, Normal, G3, G4, G5
+
+# Random seed
+seed: 42
+
+# AGGC2022-specific notes:
+# - The H5 mapping files (in patch_2mm_mapping/) map patch_2mm_idx to 256px patch indices
+# - Each slide has its own H5 file: {slide_id}.h5
+# - The dataloader uses patch_2mm_idx to extract the correct 2mm patch from features

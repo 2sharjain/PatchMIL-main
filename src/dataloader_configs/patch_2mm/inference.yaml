@@ -1,0 +1,26 @@
+# 2mm patch-level inference dataloader configuration
+# Used for MIL inference on 2mm tissue patches (AGGC2022 dataset)
+
+# Dataloader parameters
+batch_size: 8  # Can be higher for inference
+num_workers: 4
+shuffle: false  # No shuffling during inference
+
+# Patch extraction parameters
+extract_mag: 20  # Magnification level
+unit_patch_size: 256  # Size of unit patches in pixels
+overlap: 0  # Overlap between patches
+patch_2mm_size: 4096  # Size of 2mm patch in pixels at 20x
+
+# H5 caching
+cache_h5: true  # Cache H5 files for faster iteration
+feature_key: "features"  # Key for features in H5 file
+
+# Pin memory for GPU transfer
+pin_memory: true
+
+# AGGC2022-specific notes:
+# - For inference, provide DataFrame with 'slide_id' and 'patch_2mm_idx' columns
+# - The H5 mapping files (in patch_2mm_mapping/) map patch_2mm_idx to 256px patch indices
+# - Each slide has its own H5 file: {slide_id}.h5
+# - Labels are not required for inference (will be set to -1)

@@ -1,0 +1,40 @@
+AGGC2022 2mm Patch-level MIL Experiment Configuration
+================================================================================
+
+batch_size: 1
+binary_classification: True
+cache_h5: True
+checkpoint: None
+device: cuda:0
+early_stopping_patience: 5
+encoder: uni_v2
+epochs: 20
+features_path: /sci-it/projects/cedmav/data/ARPA-H/Prostate_HnE/preprocessing/AGGC22_new/20x_256px_0px_overlap/features_uni_v2
+gpu_id: None
+k_folds: 5
+labels_tsv: /sci-it/projects/cedmav/data/ARPA-H/Prostate_HnE/preprocessing/AGGC22_new/labels_ann/annotation_MIL/ann_labels.tsv
+lr: 0.0001
+mapping_dir: /sci-it/projects/cedmav/data/ARPA-H/Prostate_HnE/preprocessing/AGGC22_new/labels_ann/annotation_MIL/patch_annotation_mapping
+min_epochs: 10
+mode: train
+model: abmil.base.uni_v2.pc108-24k
+num_workers: 4
+output_dir: /sci-it/projects/cedmav/data/ARPA-H/Breast_HnE/PatchMIL/experiments/AGGC2022/results_rerun/aggc2022_abmil_ann_labels_binary
+seed: 42
+use_class_weights: True
+use_mixed_precision: True
+weight_decay: 1e-05
+
+================================================================================
+
+Class Names:
+Binary Classification Mode:
+  0: Normal
+  1: Cancerous
+
+Original to Binary Mapping:
+  Stroma (0) -> Normal (0)
+  Normal (1) -> Normal (0)
+  G3 (2) -> Cancerous (1)
+  G4 (3) -> Cancerous (1)
+  G5 (4) -> Cancerous (1)

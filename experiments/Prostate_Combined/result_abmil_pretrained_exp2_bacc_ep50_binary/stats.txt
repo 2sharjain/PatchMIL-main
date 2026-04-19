@@ -1,0 +1,89 @@
+Test  - loss: 0.9696, acc: 0.9115, auc: 0.9787, spec@98sens: 0.8021
+
+======================================================================
+TEST BALANCED ACCURACY AND STRATIFIED METRICS
+======================================================================
+
+Overall Test Balanced Accuracy: 0.9237
+
+Test Per-Dataset Balanced Accuracy:
+--------------------------------------------------
+  AGGC2022             0.8803
+  DiagSet              0.9728
+  GTEx_Prostate        1.0000
+  PRAD                 1.0000
+
+Test Per-Dataset Accuracy:
+--------------------------------------------------
+  AGGC2022             0.8857
+  DiagSet              0.9745
+  GTEx_Prostate        1.0000
+  PRAD                 1.0000
+
+Test Per-Class Accuracy:
+--------------------------------------------------
+  0 (Non-Cancer)      0.9545
+  1 (Cancerous)       0.8929
+
+Test Per-Dataset Per-Class Accuracy:
+----------------------------------------------------------------------
+  AGGC2022:
+    0 (Non-Cancer)    0.8729
+    1 (Cancerous)     0.8877
+  DiagSet:
+    0 (Non-Cancer)    0.9778
+    1 (Cancerous)     0.9677
+  GTEx_Prostate:
+    0 (Non-Cancer)    1.0000
+    1 (Cancerous)     N/A (no samples)
+  PRAD:
+    0 (Non-Cancer)    N/A (no samples)
+    1 (Cancerous)     1.0000
+
+============================================================
+Test Evaluation Metrics
+============================================================
+
+Overall Metrics:
+  Accuracy: 0.9115
+  AUC:      0.9787
+
+Per-Class Metrics:
+  Class 0:
+    ROC AUC:                        0.9694
+    Specificity at 98% sensitivity: 0.8204
+  Class 1:
+    ROC AUC:                        0.9787
+    Specificity at 98% sensitivity: 0.7839
+
+Confusion Matrix:
+[[2478  118]
+ [ 640 5333]]
+============================================================
+
+
+================================================================================
+Training Complete!
+================================================================================
+
+Validation Performance:
+  Best Balanced Acc: 0.9888
+  Best Spec@98Sens: 0.9936
+
+Test Performance:
+  Accuracy:         0.9115
+  AUC:              0.9787
+  Spec@98Sens:      0.8021
+
+Output Files:
+  Checkpoints:      ./result_abmil_pretrained_exp2_bacc_ep50_binary/checkpoints/
+  Training stats:   ./result_abmil_pretrained_exp2_bacc_ep50_binary/training_stats.csv
+  Best model:       ./result_abmil_pretrained_exp2_bacc_ep50_binary/checkpoints/best_model.pt
+================================================================================
+
+Result summary saved to: ./result_abmil_pretrained_exp2_bacc_ep50_binary/result_summary.txt
+
+
+================================================================================
+Prostate Combined Experiment Complete!
+================================================================================

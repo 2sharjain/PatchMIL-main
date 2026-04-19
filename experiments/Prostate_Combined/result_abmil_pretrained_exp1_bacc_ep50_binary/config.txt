@@ -1,0 +1,45 @@
+Prostate Combined Multi-Dataset MIL Experiment Configuration
+================================================================================
+
+aggc2022_features_path: /sci-it/projects/cedmav/data/ARPA-H/Prostate_HnE/preprocessing/AGGC22_new/20x_256px_0px_overlap/features_uni_v2
+aggc2022_mapping_dir: /sci-it/projects/cedmav/data/ARPA-H/Prostate_HnE/preprocessing/AGGC22_new/labels_MIL/annotation_MIL/patch_annotation_mapping
+balance_benign: True
+batch_size: 1
+binary_classification: True
+cache_h5: True
+checkpoint: None
+device: cuda:0
+diagset_features_path: /sci-it/projects/cedmav/data/ARPA-H/Prostate_HnE/preprocessing/DiagSet/features/20x_256px/features_uni_v2
+early_stopping_patience: 10
+encoder: uni_v2
+epochs: 50
+gpu_id: 1
+gtex_features_path: /sci-it/projects/cedmav/data/ARPA-H/Prostate_HnE/preprocessing/GTEx_Prostate/20x_256px_0px_overlap/features_uni_v2
+gtex_mapping_dir: /sci-it/projects/cedmav/data/ARPA-H/Prostate_HnE/preprocessing/GTEx_Prostate/labels_MIL/2mm_MIL/patch_2mm_mapping
+labels_tsv: /sci-it/projects/cedmav/data/ARPA-H/Breast_HnE/PatchMIL/src/dataloaders/datasets/Prostate_Combined/labels_exp1/Prostate_Combined/combined_patch_labels.tsv
+lr: 0.0001
+max_benign_ratio: 0.5
+min_epochs: 10
+mode: train
+model: abmil.base.uni_v2.pc108-24k
+num_workers: 4
+output_dir: ./result_abmil_pretrained_exp1_bacc_ep50_binary
+prad_features_path: /sci-it/projects/cedmav/data/ARPA-H/Prostate_HnE/preprocessing/TCGA-PRAD/20x_256px_0px_overlap/features_uni_v2
+prad_mapping_dir: /sci-it/projects/cedmav/data/ARPA-H/Prostate_HnE/preprocessing/TCGA-PRAD/labels_MIL/annotation_MIL/patch_annotation_mapping
+seed: 42
+use_class_weights: True
+use_mixed_precision: True
+weight_decay: 1e-05
+
+================================================================================
+
+Class Names:
+Binary Classification Mode:
+  0: Non-Cancer
+  1: Cancerous
+
+4-Category to Binary Mapping:
+  Non-Cancer (0) -> Non-Cancer (0)
+  G3 (1) -> Cancerous (1)
+  G4 (2) -> Cancerous (1)
+  G5 (3) -> Cancerous (1)

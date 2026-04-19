@@ -1,0 +1,100 @@
+                                                                                                                                                                                                                                                                                                                                                                
+Test  - loss: 0.7017, acc: 0.8937, auc: 0.9765, spec@98sens: 0.8011
+
+======================================================================
+TEST BALANCED ACCURACY AND STRATIFIED METRICS
+======================================================================
+
+Overall Test Balanced Accuracy: 0.8410
+
+Test Per-Dataset Balanced Accuracy:
+--------------------------------------------------
+  AGGC2022             0.8442
+  DiagSet              0.7573
+  GTEx_Prostate        1.0000
+  PRAD                 0.8056
+
+Test Per-Dataset Accuracy:
+--------------------------------------------------
+  AGGC2022             0.8664
+  DiagSet              0.8376
+  GTEx_Prostate        1.0000
+  PRAD                 0.8421
+
+Test Per-Class Accuracy:
+--------------------------------------------------
+  0 (Non-Cancer)      0.9797
+  1 (G3)              0.9112
+  2 (G4)              0.8426
+  3 (G5)              0.6304
+
+Test Per-Dataset Per-Class Accuracy:
+----------------------------------------------------------------------
+  AGGC2022:
+    0 (Non-Cancer)    0.9375
+    1 (G3)            0.9167
+    2 (G4)            0.8739
+    3 (G5)            0.6486
+  DiagSet:
+    0 (Non-Cancer)    0.9048
+    1 (G3)            0.9302
+    2 (G4)            0.7944
+    3 (G5)            0.4000
+  GTEx_Prostate:
+    0 (Non-Cancer)    1.0000
+    1 (G3)            N/A (no samples)
+    2 (G4)            N/A (no samples)
+    3 (G5)            N/A (no samples)
+  PRAD:
+    0 (Non-Cancer)    N/A (no samples)
+    1 (G3)            0.6667
+    2 (G4)            1.0000
+    3 (G5)            0.7500
+
+============================================================
+Test Evaluation Metrics
+============================================================
+
+Overall Metrics:
+  Accuracy: 0.8937
+  AUC:      0.9765
+
+Per-Class Metrics:
+  Class 0:
+    ROC AUC:                        0.9946
+    Specificity at 98% sensitivity: 0.9533
+  Class 1:
+    ROC AUC:                        0.9774
+    Specificity at 98% sensitivity: 0.7761
+  Class 2:
+    ROC AUC:                        0.9640
+    Specificity at 98% sensitivity: 0.7549
+  Class 3:
+    ROC AUC:                        0.9699
+    Specificity at 98% sensitivity: 0.7200
+
+Confusion Matrix:
+[[241   4   0   1]
+ [  6 154   9   0]
+ [  6  28 198   3]
+ [  0   0  17  29]]
+============================================================
+
+
+================================================================================
+Training Complete!
+================================================================================
+
+Validation Performance:
+  Best Balanced Acc: 0.8476
+  Best Spec@98Sens: 0.7691
+
+Test Performance:
+  Accuracy:         0.8937
+  AUC:              0.9765
+  Spec@98Sens:      0.8011
+
+Output Files:
+  Checkpoints:      ./result_abmil_pretrained_exp1_bacc_ep50/checkpoints/
+  Training stats:   ./result_abmil_pretrained_exp1_bacc_ep50/training_stats.csv
+  Best model:       ./result_abmil_pretrained_exp1_bacc_ep50/checkpoints/best_model.pt

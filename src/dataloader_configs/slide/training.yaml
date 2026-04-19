@@ -1,0 +1,25 @@
+# Slide-level training dataloader configuration
+# Used for MIL training with H5 patch features
+
+# Dataloader parameters
+batch_size: 1  # Recommended for MIL (each slide is a bag)
+num_workers: 4
+shuffle_train: true
+
+# Dataset parameters
+num_features: null  # Max patches per slide (null = use all)
+random_sampling: true  # Random sampling during training
+seed: 42
+
+# Data split column (in TSV)
+split_column: "fold_0"  # Column name for train/val/test splits
+train_split_name: "Training"
+val_split_name: "Validation"
+test_split_name: "Testing"
+
+# Required TSV columns
+required_columns:
+  - "slide_id"
+  - "label"
+  - "label_name"
+  - "fold_0"

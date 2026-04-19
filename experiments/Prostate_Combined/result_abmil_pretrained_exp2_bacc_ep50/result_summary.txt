@@ -1,0 +1,18 @@
+Prostate Combined Multi-Dataset Training Results
+================================================================================
+
+Model: abmil.base.uni_v2.pc108-24k
+Datasets: AGGC2022, PRAD, GTEx_Prostate, DiagSet
+Classification: 4-Category Classification (Non-Cancer, G3, G4, G5)
+Class Balancing: True
+Max Benign Ratio: 0.5
+
+Validation Performance:
+  Best Balanced Acc: 0.7030
+  Best Spec@98Sens: 0.8158
+
+Test Performance:
+  Accuracy:         0.7400
+  AUC:              0.8809
+  Spec@98Sens:      0.4676
+================================================================================

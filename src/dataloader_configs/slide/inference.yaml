@@ -1,0 +1,20 @@
+# Slide-level inference dataloader configuration
+# Used for MIL inference on whole slides
+
+# Dataloader parameters
+batch_size: 1  # Recommended for MIL (each slide is a bag)
+num_workers: 4
+shuffle: false  # No shuffling during inference
+
+# Dataset parameters
+num_features: null  # Max patches per slide (null = use all)
+
+# H5 caching
+cache_h5: true  # Cache H5 files for faster iteration
+feature_key: "features"  # Key for features in H5 file
+
+# Pin memory for GPU transfer
+pin_memory: true
+
+# Random seed
+seed: 42

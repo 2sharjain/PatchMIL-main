@@ -1,0 +1,63 @@
+Total patches: 37929
+
+Dataset Contribution:         
+Dataset              Count      Percentage
+----------------------------------------
+AGGC2022             18361       48.41%
+GTEx_Prostate        14136       37.27%
+PRAD                 2219         5.85%
+DiagSet              3213         8.47%
+
+Overall Class Distribution:   
+Class                Count      Percentage
+----------------------------------------
+0 (Non-Cancer)      18964       50.00%
+1 (G3)              4474        11.80%
+2 (G4)              13327       35.14%
+3 (G5)              1164         3.07%
+
+Per-Dataset Class Distribution:
+
+AGGC2022:
+Class                Count      Percentage
+----------------------------------------
+0 (Non-Cancer)      2926        15.94%
+1 (G3)              3359        18.29%
+2 (G4)              11253       61.29%
+3 (G5)              823          4.48%
+
+DiagSet:
+Class                Count      Percentage
+----------------------------------------
+0 (Non-Cancer)      1902        59.20%
+1 (G3)              373         11.61%
+2 (G4)              777         24.18%
+3 (G5)              161          5.01%
+
+GTEx_Prostate:
+Class                Count      Percentage
+----------------------------------------
+0 (Non-Cancer)      14136      100.00%
+
+PRAD:
+Class                Count      Percentage
+----------------------------------------
+1 (G3)              742         33.44%
+2 (G4)              1297        58.45%
+3 (G5)              180          8.11%
+
+Split Distribution:           
+Split                Count      Percentage
+----------------------------------------
+Training             26447       69.73%
+Validation           2913         7.68%
+Testing              8569        22.59%
+======================================================================
+
+✓ Saved combined_patch labels to: labels_exp2/Prostate_Combined/combined_patch_labels.tsv
+  Total samples: 37929
+  Training: 26447
+  Validation: 2913
+  Testing: 8569
+
+✓ Patch labels saved to: labels_exp2/Prostate_Combined/combined_patch_labels.tsv

@@ -48,22 +48,52 @@ def calculate_movement_scores(features_dir, labels_tsv_path, output_csv):
     
     # 3. Load labels if provided
     labels_dict = {}
-    if   and os.path.exists(labels_tsv_path):
-        labels_df = pd.read_csv(labels_tsv_path, sep='\t').drop_duplicates('slide_id').set_index('slide_id')
-        for sid in common_sids:
-            if sid in labels_df.index:
-                row = labels_df.loc[sid]
-                labels_dict[sid] = {
-                    'label': row.get('label', 'Unknown'),
-                    'class_name': row.get('class_name', 'Unknown')
-                }
+    if labels_tsv_path and os.path.exists(labels_tsv_path):
+        if labels_tsv_path.lower().endswith('.csv'):
+            labels_df = pd.read_csv(labels_tsv_path)
+        else:
+            labels_df = pd.read_csv(labels_tsv_path, sep='\t')
+            
+        if 'file_name' in labels_df.columns:
+            labels_df = labels_df.rename(columns={'file_name': 'slide_id'})
+            
+        if 'slide_id' not in labels_df.columns:
+            print("Warning: 'slide_id' (or 'file_name') column not found. Labels will be ignored.")
+        else:
+            # Strip whitespace from column names to prevent matching errors
+            labels_df.columns = labels_df.columns.str.strip()
+            
+            # Find the class_name column (handle variations like 'class_name', 'output', 'label_name')
+            class_col = 'class_name'
+            # for col in ['class_name', 'label_name', 'output', 'class', 'diagnosis']:
+            #     if col in labels_df.columns:
+            #         class_col = col
+            #         break
+                    
+            # Strip file extensions (like .svs, .tiff) so they match the feature filenames
+            labels_df['slide_id'] = labels_df['slide_id'].astype(str).apply(lambda x: os.path.splitext(x)[0])
+            
+            labels_df = labels_df.drop_duplicates('slide_id').set_index('slide_id')
+            matched_count = 0
+            for sid in common_sids:
+                if sid in labels_df.index:
+                    row = labels_df.loc[sid]
+                    c_name = row.get(class_col, 'Unknown')
+                    labels_dict[sid] = {
+                        'label': row.get('label', 'Unknown'),
+                        'class_name': str(c_name) if pd.notna(c_name) else 'Unknown'
+                    }
+                    matched_count += 1
+            print(f"Matched {matched_count} out of {len(common_sids)} slides with labels.")
+    print(labels_dict)
+            
 
     # 4. Process each epoch and extract neighborhoods
     # neighborhood_history[epoch_idx][slide_id] = set of neighbor slide_ids
     neighborhood_history = []
     
     # Kepler Mapper params
-    cover = km.Cover(n_cubes=20, perc_overlap=0.5)
+    cover = km.Cover(n_cubes=20, perc_overlap=0.3)
     clusterer = DBSCAN(eps=0.5, min_samples=3, metric='cosine')
     mapper = km.KeplerMapper(verbose=0) # Turn off verbose so it doesn't spam the console
 
@@ -105,10 +135,12 @@ def calculate_movement_scores(features_dir, labels_tsv_path, output_csv):
         for t in range(len(neighborhood_history)):
             neighbors_t = neighborhood_history[t][sid]
             
-            if sid_label != 'Unknown':
+            if sid_label != 'Unknown' and not pd.isna(sid_label):
                 same_label_count = sum(1 for n in neighbors_t if labels_dict.get(n, {}).get('label', 'Unknown') == sid_label)
                 purity_t = same_label_count / len(neighbors_t) if neighbors_t else 0.0
                 purity_per_epoch.append(purity_t)
+            else:
+                purity_per_epoch.append(np.nan)
             
             # Compare epoch t to epoch t+1 for movement
             if t < len(neighborhood_history) - 1:
@@ -117,8 +149,9 @@ def calculate_movement_scores(features_dir, labels_tsv_path, output_csv):
                 distances_per_step.append(dist)
                 total_distance += dist
             
-        avg_distance = total_distance / len(distances_per_step) if distances_per_step else 0
-        avg_purity = sum(purity_per_epoch) / len(purity_per_epoch) if purity_per_epoch else 0.0
+        avg_distance = total_distance / len(distances_per_step) if distances_per_step else 0.0
+        valid_purities = [p for p in purity_per_epoch if not pd.isna(p)]
+        avg_purity = sum(valid_purities) / len(valid_purities) if valid_purities else np.nan
         
         record = {
             'slide_id': sid,
@@ -138,6 +171,9 @@ def calculate_movement_scores(features_dir, labels_tsv_path, output_csv):
         if sid in labels_dict:
             record['label'] = labels_dict[sid]['label']
             record['class_name'] = labels_dict[sid]['class_name']
+        else:
+            record['label'] = 'Unknown'
+            record['class_name'] = 'Unknown'
             
         movement_records.append(record)
 

@@ -10,19 +10,19 @@ from src.builder_utils import clean_state_dict
 
 def extract_all_features(
     weights_path: str,
-    features_dir: str,
+    features_dirs: list,
     output_path: str,
     in_dim: int,
     num_classes: int
 ):
     """
-    Loads a custom-trained ABMIL model, iterates through a directory of H5
+    Loads a custom-trained ABMIL model, iterates through multiple directories of H5
     feature files, extracts the hidden representation for each, and saves
     them to a single file.
 
     Args:
         weights_path (str): Path to your custom .pt model weights file.
-        features_dir (str): Path to the directory containing .h5 feature files.
+        features_dirs (list): List of paths to directories containing .h5 feature files.
         output_path (str): Path to save the final .pt file with all features.
         in_dim (int): The input feature dimension of your model.
         num_classes (int): The number of output classes of your model.
@@ -74,9 +74,12 @@ def extract_all_features(
     model.eval()
 
     # --- 4. Find and Process Feature Files ---
-    feature_files = glob.glob(os.path.join(features_dir, '*.h5'))
+    feature_files = []
+    for d in features_dirs:
+        feature_files.extend(glob.glob(os.path.join(d, '*.h5')))
+
     if not feature_files:
-        print(f"Error: No .h5 files found in '{features_dir}'. Please check the path.")
+        print(f"Error: No .h5 files found in the provided directories: {features_dirs}. Please check the paths.")
         return
     print(f"\nFound {len(feature_files)} feature files to process.")
 
@@ -135,7 +138,7 @@ if __name__ == '__main__':
         description="Extract slide-level features from a dataset using a custom ABMIL model."
     )
     parser.add_argument('--weights_path', type=str, required=True, help='Path to your custom .pt model weights file.')
-    parser.add_argument('--features_dir', type=str, required=True, help='Directory containing .h5 feature files.')
+    parser.add_argument('--features_dirs', type=str, nargs='+', required=True, help='One or more directories containing .h5 feature files.')
     parser.add_argument('--output_path', type=str, default='outputs/extracted_slide_features.pt', help='Path to save the final .pt file with all features.')
     parser.add_argument('--in_dim', type=int, default=1536, help='The input feature dimension of your model.')
     parser.add_argument('--num_classes', type=int, default=2, help='The number of output classes of your model.')
@@ -144,7 +147,7 @@ if __name__ == '__main__':
 
     extract_all_features(
         weights_path=args.weights_path,
-        features_dir=args.features_dir,
+        features_dirs=args.features_dirs,
         output_path=args.output_path,
         in_dim=args.in_dim,
         num_classes=args.num_classes
@@ -152,10 +155,22 @@ if __name__ == '__main__':
 
 
 """
-Commands to run this:
 python extract_features.py \
     --weights_path /home/toshitjain/MIL-Lab/mymodels/checkpoints/epoch_014.pt \
-    --features_dir  /sci-it/projects/cedmav/data/ARPA-H/Prostate_HnE/preprocessing/AGGC22_new/10x_256px_0px_overlap/features_uni_v2 \
+    --features_dirs  /sci-it/projects/cedmav/data/ARPA-H/Prostate_HnE/preprocessing/AGGC22_new/10x_256px_0px_overlap/features_uni_v2 \
+                     /sci-it/projects/cedmav/data/ARPA-H/Prostate_HnE/preprocessing/GTEx_Prostate/20x_256px_0px_overlap/features_uni_v2 \
+    --output_path /local/scratch/nvme/hiddenreps/AGGC22_new/10x_256px_0px_overlap/extracted_features.pt \
+    --in_dim 1536 \
+    --num_classes 2
+
+
+
+"""
+"""
+python extract_features.py \
+    --weights_path /home/toshitjain/MIL-Lab/mymodels/checkpoints/epoch_014.pt \
+    --features_dirs   /sci-it/projects/cedmav/data/ARPA-H/Prostate_HnE/preprocessing/AGGC22_new/10x_256px_0px_overlap/features_uni_v2\
+                     /sci-it/projects/cedmav/data/ARPA-H/Prostate_HnE/preprocessing/GTEx_Prostate/20x_256px_0px_overlap/features_uni_v2 \
     --output_path /local/scratch/nvme/hiddenreps/AGGC22_new/10x_256px_0px_overlap/extracted_features.pt \
     --in_dim 1536 \
     --num_classes 2

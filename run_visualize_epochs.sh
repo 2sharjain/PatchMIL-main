@@ -1,12 +1,13 @@
 #!/bin/bash
 
 # Configuration
-FEATURES_DIR="/local/scratch/nvme/hiddenreps/GTEx_Prostate/20x_256px_0px_overlap"
-LABELS_TSV="/sci-it/projects/cedmav/data/ARPA-H/Prostate_HnE/preprocessing/GTEx_Prostate/GTEx_prostate_labels.csv"
-OUTPUT_DIR="/local/scratch/nvme/hiddenreps/GTEx_Prostate/20x_256px_0px_overlap"
+FEATURES_DIR="/local/scratch/nvme/hiddenreps/aggc22_gleason19_gtex_prad/20x_256px_0px_overlap"
+LABELS_TSV="/home/toshitjain/PatchMIL-main/labels/aggc22_gleason19_gtex_prad_labels.tsv"
+OUTPUT_DIR="/local/scratch/nvme/hiddenreps/aggc22_gleason19_gtex_prad/20x_256px_0px_overlap"
 
 # Loop through epochs 1 to 14
-for i in {1..14}; do
+# for i in {1..14}; do
+for i in 1 7 14; do
     # Format epoch number with 3 digits (e.g., 001, ..., 014)
     EPOCH_STR=$(printf "%03d" "$i")
     

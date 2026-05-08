@@ -129,8 +129,28 @@ def visualize_features(features_path, labels_tsv_path, output_path):
         title=f'Kepler Mapper of Slide Features ({os.path.basename(features_path)})',
         custom_tooltips=tooltips,
         color_function=aligned_labels,
-        color_function_name=color_function_name
+        color_function_name=color_function_name,
+        include_searchbar=True
     )
+
+    # Inject custom CSS to make the background white and text black
+    print("Applying white background theme...")
+    with open(output_path_html, 'r', encoding='utf-8') as f:
+        html_content = f.read()
+    
+    # custom_style = """
+    # <style>
+    #     body, #canvas, #panes, #header, #demo { background: white !important; background-color: rgba(150, 150, 150, 0.95) !important; color: black !important; }
+    #     svg text { fill: black !important; text-shadow: none !important; }
+    #     .meta, .pane_content, #search { color: black !important; }
+    #     #tooltip { background-color: rgba(150, 150, 150, 0.95) !important; color: black !important; border: 1px solid black !important; }
+    #     path.link { stroke: #999999 !important; }
+    # </style>
+    # """
+    html_content = html_content.replace("</body>", custom_style + "\n</body>")
+    
+    with open(output_path_html, 'w', encoding='utf-8') as f:
+        f.write(html_content)
 
     print(f"Graph saved to {output_path_html}")
 
@@ -159,6 +179,11 @@ python visualize_features.py \
     --output_path /local/scratch/nvme/hiddenreps/AGGC22_new/10x_256px_0px_overlap/kmapper_epoch_014.html
 '''
 
-
+'''
+python visualize_features.py \
+    --features_path /local/scratch/nvme/hiddenreps/AGGC22_new/10x_256px_0px_overlap/extracted_features_epoch_014.pt \
+    --labels_tsv /home/toshitjain/PatchMIL-main/labels/aggc22_gleason19_gtex_prad_labels.tsv \
+    --output_path /local/scratch/nvme/hiddenreps/aggc22_gleason19_gtex_prad/20x_256px_0px_overlap/kmapper_epoch_014.html
+'''
 
 # /sci-it/projects/cedmav/data/ARPA-H/Prostate_HnE/preprocessing/AGGC22_new/Annotations_geojson

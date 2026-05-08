@@ -1,0 +1,1407 @@
+slide_id	h5_idx	label	fold_0	class_name	num_patches	dataset	found_classes	num_masks	num_pathologists_cancer	mask_values
+Subset1_Test_1	0	1	Testing	cancer	42074	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_10	0	1	Testing	cancer	12601	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset1_Test_11	0	1	Testing	cancer	11780	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset1_Test_12	0	1	Testing	cancer	48385	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_13	0	1	Testing	cancer	33473	AGGC22	G3,G4,Stroma			
+Subset1_Test_15	0	1	Testing	cancer	38836	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset1_Test_16	0	1	Testing	cancer	40626	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_17	0	1	Testing	cancer	54327	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset1_Test_18	0	1	Testing	cancer	21695	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_19	0	1	Testing	cancer	39847	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_2	0	1	Testing	cancer	54433	AGGC22	G4,Normal,Stroma			
+Subset1_Test_20	0	1	Testing	cancer	41119	AGGC22	G3,G4,Stroma			
+Subset1_Test_21	0	1	Testing	cancer	38992	AGGC22	G4,Normal,Stroma			
+Subset1_Test_22	0	1	Testing	cancer	41989	AGGC22	G3,G4,Normal			
+Subset1_Test_23	0	1	Testing	cancer	40997	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_24	0	1	Testing	cancer	43808	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_25	0	1	Testing	cancer	43022	AGGC22	G4,Normal,Stroma			
+Subset1_Test_26	0	1	Testing	cancer	52412	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_27	0	1	Testing	cancer	37335	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_28	0	1	Testing	cancer	48990	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_29	0	1	Testing	cancer	25241	AGGC22	G3,G4,Stroma			
+Subset1_Test_3	0	1	Testing	cancer	34647	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset1_Test_30	0	1	Testing	cancer	39207	AGGC22	G4,G5,Stroma			
+Subset1_Test_31	0	1	Testing	cancer	44251	AGGC22	G3,G4,G5,Normal			
+Subset1_Test_32	0	1	Testing	cancer	53564	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_33	0	1	Testing	cancer	47039	AGGC22	G3,G4,Stroma			
+Subset1_Test_34	0	1	Testing	cancer	37302	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset1_Test_35	0	1	Testing	cancer	37418	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_36	0	1	Testing	cancer	43116	AGGC22	G3,G4,Stroma			
+Subset1_Test_37	0	1	Testing	cancer	37676	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_38	0	1	Testing	cancer	41305	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_39	0	1	Testing	cancer	36985	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_4	0	1	Testing	cancer	37566	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_40	0	1	Testing	cancer	36702	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_41	0	1	Testing	cancer	50047	AGGC22	G3,G4			
+Subset1_Test_42	0	1	Testing	cancer	48127	AGGC22	G5,Stroma			
+Subset1_Test_43	0	1	Testing	cancer	32485	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_44	0	1	Testing	cancer	26111	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_45	0	1	Testing	cancer	36306	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_5	0	1	Testing	cancer	17691	AGGC22	G3,G4,G5,Stroma			
+Subset1_Test_6	0	1	Testing	cancer	59362	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset1_Test_7	0	1	Testing	cancer	30899	AGGC22	G3,Normal,Stroma			
+Subset1_Test_8	0	1	Testing	cancer	49620	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Test_9	0	1	Testing	cancer	41992	AGGC22	G3,G4,Normal,Stroma			
+Subset2_Test_1	0	1	Testing	cancer	1143	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset2_Test_10	0	1	Testing	cancer	1766	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset2_Test_11	0	1	Testing	cancer	356	AGGC22	G3,G4,Normal,Stroma			
+Subset2_Test_12	0	1	Testing	cancer	1030	AGGC22	G3,Normal,Stroma			
+Subset2_Test_13	0	1	Testing	cancer	868	AGGC22	G3,Normal,Stroma			
+Subset2_Test_14	0	1	Testing	cancer	2133	AGGC22	G3,G4,Normal,Stroma			
+Subset2_Test_15	0	1	Testing	cancer	1692	AGGC22	G3,G4,Normal,Stroma			
+Subset2_Test_2	0	1	Testing	cancer	884	AGGC22	G3,Normal,Stroma			
+Subset2_Test_3	0	1	Testing	cancer	1715	AGGC22	G3,G4,Normal,Stroma			
+Subset2_Test_4	0	1	Testing	cancer	1122	AGGC22	G3,G4,Normal,Stroma			
+Subset2_Test_5	0	1	Testing	cancer	563	AGGC22	G3,G4,Stroma			
+Subset2_Test_6	0	1	Testing	cancer	2184	AGGC22	G3,Normal,Stroma			
+Subset2_Test_7	0	1	Testing	cancer	1341	AGGC22	G3,Normal,Stroma			
+Subset2_Test_8	0	1	Testing	cancer	2259	AGGC22	G3,Normal,Stroma			
+Subset2_Test_9	0	1	Testing	cancer	2773	AGGC22	G4,G5,Normal,Stroma			
+Subset3_Test_10_Akoya	0	1	Testing	cancer	19184	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_10_KFBio	0	1	Testing	cancer	21019	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_10_Leica	0	1	Testing	cancer	17266	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_10_Olympus	0	1	Testing	cancer	15948	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_10_Philips	0	1	Testing	cancer	19546	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_10_Zeiss	0	1	Testing	cancer	24826	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_11_Akoya	0	1	Testing	cancer	50327	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_11_KFBio	0	1	Testing	cancer	56952	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_11_Leica	0	1	Testing	cancer	44935	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_11_Olympus	0	1	Testing	cancer	42976	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_11_Philips	0	1	Testing	cancer	53339	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_12_Akoya	0	1	Testing	cancer	44247	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Test_12_KFBio	0	1	Testing	cancer	51679	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Test_12_Leica	0	1	Testing	cancer	39147	AGGC22	G3,G4,G5			
+Subset3_Test_12_Olympus	0	1	Testing	cancer	37069	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Test_12_Philips	0	1	Testing	cancer	47461	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Test_1_Akoya	0	1	Testing	cancer	46882	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_1_KFBio	0	1	Testing	cancer	53078	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_1_Leica	0	1	Testing	cancer	42813	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_1_Olympus	0	1	Testing	cancer	38887	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_1_Philips	0	1	Testing	cancer	48737	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_1_Zeiss	0	1	Testing	cancer	62534	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_2_Akoya	0	1	Testing	cancer	41508	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_2_KFBio	0	1	Testing	cancer	48940	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_2_Leica	0	1	Testing	cancer	37790	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_2_Olympus	0	1	Testing	cancer	35550	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_2_Philips	0	1	Testing	cancer	44834	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_2_Zeiss	0	1	Testing	cancer	57145	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_3_Akoya	0	1	Testing	cancer	47270	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_3_KFBio	0	1	Testing	cancer	54074	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_3_Leica	0	1	Testing	cancer	44428	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_3_Olympus	0	1	Testing	cancer	40934	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_3_Philips	0	1	Testing	cancer	51301	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_3_Zeiss	0	1	Testing	cancer	65455	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_4_Akoya	0	1	Testing	cancer	51209	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Test_4_KFBio	0	1	Testing	cancer	62518	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Test_4_Leica	0	1	Testing	cancer	49756	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Test_4_Olympus	0	1	Testing	cancer	46351	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Test_4_Philips	0	1	Testing	cancer	57450	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Test_5_Akoya	0	1	Testing	cancer	35001	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_5_KFBio	0	1	Testing	cancer	40187	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_5_Leica	0	1	Testing	cancer	30388	AGGC22	G3,G4,Normal			
+Subset3_Test_5_Olympus	0	1	Testing	cancer	29245	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_5_Philips	0	1	Testing	cancer	36797	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_6_Akoya	0	1	Testing	cancer	50560	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_6_KFBio	0	1	Testing	cancer	60731	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_6_Leica	0	1	Testing	cancer	46963	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_6_Olympus	0	1	Testing	cancer	44161	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_6_Philips	0	1	Testing	cancer	56074	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_6_Zeiss	0	1	Testing	cancer	71568	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_7_Akoya	0	1	Testing	cancer	34315	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_7_KFBio	0	1	Testing	cancer	41766	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_7_Leica	0	1	Testing	cancer	33728	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_7_Olympus	0	1	Testing	cancer	30738	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_7_Philips	0	1	Testing	cancer	39122	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Test_8_Akoya	0	1	Testing	cancer	38538	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Test_8_KFBio	0	1	Testing	cancer	42118	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Test_8_Leica	0	1	Testing	cancer	34626	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Test_8_Olympus	0	1	Testing	cancer	31929	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Test_8_Philips	0	1	Testing	cancer	39298	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Test_8_Zeiss	0	1	Testing	cancer	49850	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Test_9_Akoya	0	1	Testing	cancer	43789	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Test_9_KFBio	0	1	Testing	cancer	50332	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Test_9_Leica	0	1	Testing	cancer	40152	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Test_9_Olympus	0	1	Testing	cancer	37423	AGGC22	G3,G5,Normal,Stroma			
+Subset3_Test_9_Philips	0	1	Testing	cancer	46599	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Test_9_Zeiss	0	1	Testing	cancer	60409	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset1_Train_1	0	1	Training	cancer	40910	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_10	0	1	Training	cancer	57623	AGGC22	G4,Stroma			
+Subset1_Train_100	0	1	Training	cancer	30444	AGGC22	G4,Stroma			
+Subset1_Train_101	0	1	Training	cancer	22456	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_102	0	1	Training	cancer	41349	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_103	0	1	Training	cancer	41099	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_104	0	1	Training	cancer	45887	AGGC22	G3,G4			
+Subset1_Train_105	0	1	Training	cancer	40073	AGGC22	G3,Normal,Stroma			
+Subset1_Train_11	0	1	Training	cancer	35833	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_12	0	1	Training	cancer	32993	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_13	0	1	Training	cancer	46180	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_14	0	1	Training	cancer	42511	AGGC22	G4,Normal,Stroma			
+Subset1_Train_15	0	1	Training	cancer	36970	AGGC22	G3,Normal,Stroma			
+Subset1_Train_16	0	1	Training	cancer	14773	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_17	0	1	Training	cancer	45169	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_18	0	1	Training	cancer	12608	AGGC22	G3,Normal,Stroma			
+Subset1_Train_19	0	1	Training	cancer	5828	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset1_Train_2	0	1	Training	cancer	44627	AGGC22	G3,G4,Stroma			
+Subset1_Train_20	0	1	Training	cancer	38495	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset1_Train_21	0	1	Training	cancer	15507	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_22	0	1	Training	cancer	44263	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_23	0	1	Training	cancer	42991	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_24	0	1	Training	cancer	48049	AGGC22	G3,G4,G5,Stroma			
+Subset1_Train_25	0	1	Training	cancer	40894	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_26	0	1	Training	cancer	53886	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset1_Train_27	0	1	Training	cancer	36942	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_28	0	1	Training	cancer	30158	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_29	0	1	Training	cancer	44063	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_3	0	1	Training	cancer	49564	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_30	0	1	Training	cancer	27907	AGGC22	G4,Normal,Stroma			
+Subset1_Train_31	0	1	Validation	cancer	37124	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_32	0	1	Training	cancer	40334	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_33	0	1	Training	cancer	39144	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_34	0	1	Training	cancer	35358	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_35	0	1	Training	cancer	35896	AGGC22	G3,Normal,Stroma			
+Subset1_Train_36	0	1	Training	cancer	51104	AGGC22	G3,Normal,Stroma			
+Subset1_Train_37	0	1	Training	cancer	48050	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset1_Train_38	0	1	Training	cancer	47408	AGGC22	G4,G5,Normal,Stroma			
+Subset1_Train_39	0	1	Training	cancer	35637	AGGC22	G3,G4,Stroma			
+Subset1_Train_4	0	1	Training	cancer	53318	AGGC22	G4,G5,Normal,Stroma			
+Subset1_Train_40	0	1	Training	cancer	19175	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_41	0	1	Training	cancer	51236	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_42	0	1	Training	cancer	34996	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset1_Train_43	0	1	Training	cancer	41378	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_44	0	1	Training	cancer	42047	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_45	0	1	Validation	cancer	37473	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_46	0	1	Training	cancer	37548	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_47	0	1	Training	cancer	43367	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_48	0	1	Training	cancer	16826	AGGC22	G3,G4,Normal			
+Subset1_Train_49	0	1	Training	cancer	22595	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_5	0	1	Training	cancer	21032	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset1_Train_50	0	1	Training	cancer	34184	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_51	0	1	Training	cancer	47033	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_52	0	1	Training	cancer	28398	AGGC22	G4,Normal,Stroma			
+Subset1_Train_53	0	1	Training	cancer	32038	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_54	0	1	Training	cancer	37888	AGGC22	G4			
+Subset1_Train_55	0	1	Training	cancer	45936	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_56	0	1	Training	cancer	40374	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_57	0	1	Training	cancer	41552	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset1_Train_58	0	1	Training	cancer	36678	AGGC22	G4,G5,Normal,Stroma			
+Subset1_Train_59	0	1	Validation	cancer	41838	AGGC22	G3,G4,Normal			
+Subset1_Train_6	0	1	Training	cancer	38099	AGGC22	G3,G4,Normal			
+Subset1_Train_60	0	1	Training	cancer	53145	AGGC22	G3,G4,Normal			
+Subset1_Train_61	0	1	Training	cancer	46418	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_62	0	1	Training	cancer	50492	AGGC22	G3,G4			
+Subset1_Train_63	0	1	Training	cancer	47997	AGGC22	G3,Normal,Stroma			
+Subset1_Train_64	0	1	Training	cancer	33257	AGGC22	G3,Normal			
+Subset1_Train_65	0	1	Training	cancer	40127	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_66	0	1	Training	cancer	37866	AGGC22	G3,G4,G5			
+Subset1_Train_67	0	1	Training	cancer	38781	AGGC22	G3,G4			
+Subset1_Train_68	0	1	Training	cancer	34194	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_69	0	1	Training	cancer	38925	AGGC22	G3,G5,Stroma			
+Subset1_Train_7	0	1	Training	cancer	16487	AGGC22	G3,Normal,Stroma			
+Subset1_Train_70	0	1	Validation	cancer	41766	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset1_Train_71	0	1	Training	cancer	8351	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_72	0	1	Training	cancer	41852	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_73	0	1	Training	cancer	32086	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_74	0	1	Training	cancer	41077	AGGC22	G3,Normal,Stroma			
+Subset1_Train_75	0	1	Training	cancer	11823	AGGC22	G3,G4,Normal			
+Subset1_Train_76	0	1	Validation	cancer	35417	AGGC22	G3,G4,Stroma			
+Subset1_Train_77	0	1	Training	cancer	50436	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_78	0	1	Training	cancer	39876	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_79	0	1	Training	cancer	45784	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_8	0	1	Training	cancer	44439	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_80	0	1	Validation	cancer	31297	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_81	0	1	Training	cancer	47565	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_82	0	1	Training	cancer	43688	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_83	0	1	Training	cancer	42428	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_84	0	1	Training	cancer	42564	AGGC22	G3,G4			
+Subset1_Train_85	0	1	Training	cancer	42654	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_86	0	1	Training	cancer	41237	AGGC22	G3,G4,Stroma			
+Subset1_Train_88	0	1	Training	cancer	45305	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_89	0	1	Training	cancer	35158	AGGC22	G3,G4,Stroma			
+Subset1_Train_9	0	1	Training	cancer	43850	AGGC22	G4,G5,Normal,Stroma			
+Subset1_Train_90	0	1	Training	cancer	45712	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_91	0	1	Training	cancer	28521	AGGC22	G4,Normal,Stroma			
+Subset1_Train_92	0	1	Training	cancer	34700	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_93	0	1	Validation	cancer	40974	AGGC22	G3,Normal,Stroma			
+Subset1_Train_94	0	1	Training	cancer	30817	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset1_Train_95	0	1	Training	cancer	6788	AGGC22	G3,G4,Stroma			
+Subset1_Train_97	0	1	Training	cancer	42435	AGGC22	G3,G4,Normal,Stroma			
+Subset1_Train_98	0	1	Validation	cancer	30917	AGGC22	G3,G5,Stroma			
+Subset1_Train_99	0	1	Training	cancer	49451	AGGC22	G3,Normal,Stroma			
+Subset2_Train_1	0	1	Training	cancer	701	AGGC22	G3,G4,Normal,Stroma			
+Subset2_Train_10	0	1	Training	cancer	2313	AGGC22	G4,Normal,Stroma			
+Subset2_Train_11	0	1	Training	cancer	407	AGGC22	G3,G4,Normal,Stroma			
+Subset2_Train_12	0	1	Training	cancer	817	AGGC22	G3,Normal,Stroma			
+Subset2_Train_13	0	1	Training	cancer	1304	AGGC22	G3,Normal,Stroma			
+Subset2_Train_14	0	1	Training	cancer	702	AGGC22	G3,G4,Normal,Stroma			
+Subset2_Train_15	0	1	Training	cancer	1676	AGGC22	G3,G4,Normal,Stroma			
+Subset2_Train_16	0	1	Training	cancer	1852	AGGC22	G3,G4,Stroma			
+Subset2_Train_17	0	1	Training	cancer	817	AGGC22	G4,Normal,Stroma			
+Subset2_Train_19	0	1	Training	cancer	793	AGGC22	G3,G4,Normal,Stroma			
+Subset2_Train_2	0	1	Training	cancer	877	AGGC22	G3,Normal,Stroma			
+Subset2_Train_20	0	1	Validation	cancer	753	AGGC22	G3,G4,Normal,Stroma			
+Subset2_Train_21	0	1	Training	cancer	1561	AGGC22	G3,Normal,Stroma			
+Subset2_Train_22	0	1	Training	cancer	1319	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset2_Train_23	0	1	Training	cancer	2113	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset2_Train_24	0	1	Training	cancer	1906	AGGC22	G3,G4,Normal,Stroma			
+Subset2_Train_25	0	1	Training	cancer	1506	AGGC22	G3,G4,Normal,Stroma			
+Subset2_Train_26	0	1	Training	cancer	1221	AGGC22	G3,G4,Normal,Stroma			
+Subset2_Train_27	0	1	Training	cancer	2061	AGGC22	G3,G4,Normal,Stroma			
+Subset2_Train_29	0	1	Training	cancer	900	AGGC22	G3,G4,Normal,Stroma			
+Subset2_Train_3	0	1	Training	cancer	793	AGGC22	G3,G4,Normal,Stroma			
+Subset2_Train_32	0	1	Training	cancer	2449	AGGC22	G3,G4,Normal,Stroma			
+Subset2_Train_33	0	1	Training	cancer	544	AGGC22	G3,Normal,Stroma			
+Subset2_Train_34	0	1	Validation	cancer	344	AGGC22	G3,Normal,Stroma			
+Subset2_Train_35	0	1	Training	cancer	1691	AGGC22	G3,Normal,Stroma			
+Subset2_Train_36	0	1	Training	cancer	1861	AGGC22	G3,G4,Stroma			
+Subset2_Train_37	0	1	Training	cancer	1185	AGGC22	G3,Normal,Stroma			
+Subset2_Train_4	0	1	Training	cancer	1271	AGGC22	G3,Normal,Stroma			
+Subset2_Train_5	0	1	Training	cancer	1429	AGGC22	G3,G4,Stroma			
+Subset2_Train_6	0	1	Training	cancer	545	AGGC22	G4,G5,Normal			
+Subset2_Train_8	0	1	Training	cancer	2010	AGGC22	G3,G4,Normal,Stroma			
+Subset2_Train_9	0	1	Training	cancer	1689	AGGC22	G3,G4,Stroma			
+Subset3_Train_10_Akoya	0	1	Training	cancer	3889	AGGC22	G3,Normal,Stroma			
+Subset3_Train_10_KFBio	0	1	Training	cancer	4296	AGGC22	G3,Normal,Stroma			
+Subset3_Train_10_Leica	0	1	Training	cancer	3525	AGGC22	G3,Normal,Stroma			
+Subset3_Train_10_Olympus	0	1	Training	cancer	3292	AGGC22	G3,Normal,Stroma			
+Subset3_Train_10_Philips	0	1	Training	cancer	4028	AGGC22	G3,Normal,Stroma			
+Subset3_Train_11_Akoya	0	1	Training	cancer	25250	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_11_KFBio	0	1	Training	cancer	29610	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_11_Leica	0	1	Validation	cancer	22647	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_11_Olympus	0	1	Training	cancer	21034	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_11_Philips	0	1	Validation	cancer	26655	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_11_Zeiss	0	1	Training	cancer	34898	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_12_Akoya	0	1	Training	cancer	32350	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_12_KFBio	0	1	Training	cancer	37562	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_12_Leica	0	1	Training	cancer	29144	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_12_Olympus	0	1	Training	cancer	27720	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_12_Philips	0	1	Training	cancer	33113	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_12_Zeiss	0	1	Training	cancer	45296	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_13_Akoya	0	1	Training	cancer	27402	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_13_KFBio	0	1	Training	cancer	32040	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_13_Leica	0	1	Training	cancer	25019	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_13_Olympus	0	1	Training	cancer	23196	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_13_Philips	0	1	Training	cancer	28818	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_13_Zeiss	0	1	Training	cancer	38401	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_14_Akoya	0	1	Training	cancer	23497	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_14_KFBio	0	1	Training	cancer	27748	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_14_Leica	0	1	Training	cancer	20903	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_14_Olympus	0	1	Training	cancer	19897	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_14_Philips	0	1	Training	cancer	25064	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_14_Zeiss	0	1	Training	cancer	33080	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_15_Akoya	0	1	Training	cancer	22203	AGGC22	G4,G5,Normal,Stroma			
+Subset3_Train_15_KFBio	0	1	Training	cancer	26394	AGGC22	G4,G5,Normal,Stroma			
+Subset3_Train_15_Leica	0	1	Training	cancer	19954	AGGC22	G4,G5,Normal,Stroma			
+Subset3_Train_15_Olympus	0	1	Training	cancer	18583	AGGC22	G4,G5,Normal,Stroma			
+Subset3_Train_15_Philips	0	1	Training	cancer	23655	AGGC22	G4,G5,Normal,Stroma			
+Subset3_Train_16_Akoya	0	1	Training	cancer	33362	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_16_KFBio	0	1	Training	cancer	36978	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_16_Leica	0	1	Training	cancer	29759	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_16_Olympus	0	1	Training	cancer	27738	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_16_Philips	0	1	Training	cancer	34402	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_16_Zeiss	0	1	Training	cancer	43755	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_17_Akoya	0	1	Training	cancer	41388	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_17_KFBio	0	1	Training	cancer	48873	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_17_Leica	0	1	Training	cancer	36174	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_17_Olympus	0	1	Training	cancer	34429	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_17_Philips	0	1	Training	cancer	43698	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_18_Akoya	0	1	Training	cancer	35147	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_18_KFBio	0	1	Training	cancer	42671	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_18_Leica	0	1	Validation	cancer	34565	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_18_Olympus	0	1	Training	cancer	31643	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_18_Philips	0	1	Training	cancer	40823	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_19_Akoya	0	1	Training	cancer	37183	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_19_KFBio	0	1	Training	cancer	40764	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_19_Leica	0	1	Training	cancer	31958	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_19_Olympus	0	1	Training	cancer	30839	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_19_Philips	0	1	Training	cancer	38115	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_1_Akoya	0	1	Training	cancer	40814	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_1_KFBio	0	1	Training	cancer	46253	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_1_Leica	0	1	Training	cancer	36156	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_1_Olympus	0	1	Training	cancer	33845	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_1_Philips	0	1	Validation	cancer	42540	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_1_Zeiss	0	1	Validation	cancer	54358	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_20_Akoya	0	1	Training	cancer	18655	AGGC22	G3,Normal,Stroma			
+Subset3_Train_20_KFBio	0	1	Training	cancer	20391	AGGC22	G3,Normal,Stroma			
+Subset3_Train_20_Leica	0	1	Training	cancer	16618	AGGC22	G3,Normal,Stroma			
+Subset3_Train_20_Philips	0	1	Validation	cancer	18995	AGGC22	G3,Normal,Stroma			
+Subset3_Train_21_Akoya	0	1	Training	cancer	40915	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_21_KFBio	0	1	Training	cancer	47269	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_21_Leica	0	1	Training	cancer	36901	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_21_Olympus	0	1	Validation	cancer	34860	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_21_Philips	0	1	Training	cancer	43603	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_21_Zeiss	0	1	Training	cancer	55809	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_22_Akoya	0	1	Validation	cancer	37390	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_22_KFBio	0	1	Training	cancer	46857	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_22_Leica	0	1	Training	cancer	34764	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_22_Olympus	0	1	Validation	cancer	33027	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_22_Philips	0	1	Training	cancer	41959	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_23_Akoya	0	1	Training	cancer	43481	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_23_KFBio	0	1	Training	cancer	54062	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_23_Leica	0	1	Validation	cancer	41598	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_23_Olympus	0	1	Training	cancer	38611	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_23_Philips	0	1	Training	cancer	49520	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_23_Zeiss	0	1	Training	cancer	65428	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_24_Akoya	0	1	Training	cancer	26347	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_24_KFBio	0	1	Training	cancer	32137	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_24_Leica	0	1	Training	cancer	24327	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_24_Olympus	0	1	Training	cancer	22432	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_24_Philips	0	1	Training	cancer	29127	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_25_Akoya	0	1	Training	cancer	45420	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_25_KFBio	0	1	Training	cancer	54896	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_25_Leica	0	1	Training	cancer	44375	AGGC22	G3,G4,Stroma			
+Subset3_Train_25_Olympus	0	1	Training	cancer	39654	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_25_Philips	0	1	Training	cancer	52929	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_25_Zeiss	0	1	Training	cancer	71068	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_26_Akoya	0	1	Training	cancer	49641	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_26_KFBio	0	1	Training	cancer	59224	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_26_Leica	0	1	Training	cancer	48033	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_26_Olympus	0	1	Validation	cancer	43953	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_26_Philips	0	1	Training	cancer	55150	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_2_Akoya	0	1	Training	cancer	41690	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_2_KFBio	0	1	Training	cancer	47590	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_2_Leica	0	1	Training	cancer	38065	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_2_Olympus	0	1	Training	cancer	35049	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_2_Philips	0	1	Validation	cancer	43826	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_3_Akoya	0	1	Training	cancer	43912	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_3_KFBio	0	1	Training	cancer	51149	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_3_Leica	0	1	Training	cancer	40633	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_3_Olympus	0	1	Training	cancer	38131	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_3_Philips	0	1	Validation	cancer	47178	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_4_Akoya	0	1	Training	cancer	42243	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_4_KFBio	0	1	Training	cancer	47435	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_4_Leica	0	1	Training	cancer	37726	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_4_Olympus	0	1	Training	cancer	35172	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_4_Philips	0	1	Training	cancer	43686	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_5_Akoya	0	1	Training	cancer	33477	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_5_KFBio	0	1	Training	cancer	38528	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_5_Leica	0	1	Training	cancer	30787	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_5_Olympus	0	1	Training	cancer	28188	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_5_Philips	0	1	Training	cancer	35486	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_5_Zeiss	0	1	Validation	cancer	48329	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_6_Akoya	0	1	Training	cancer	31797	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_6_KFBio	0	1	Training	cancer	35941	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_6_Leica	0	1	Training	cancer	28780	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_6_Olympus	0	1	Training	cancer	26675	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_6_Philips	0	1	Validation	cancer	33195	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_6_Zeiss	0	1	Training	cancer	43035	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_7_Akoya	0	1	Training	cancer	43896	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_7_KFBio	0	1	Training	cancer	52738	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_7_Leica	0	1	Training	cancer	40355	AGGC22	G3,G4,Stroma			
+Subset3_Train_7_Olympus	0	1	Validation	cancer	38809	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_7_Philips	0	1	Training	cancer	48151	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_7_Zeiss	0	1	Training	cancer	57635	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_8_Akoya	0	1	Training	cancer	39105	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_8_KFBio	0	1	Training	cancer	44928	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_8_Leica	0	1	Training	cancer	34304	AGGC22	G3,G4,G5,Normal			
+Subset3_Train_8_Olympus	0	1	Training	cancer	33036	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_8_Philips	0	1	Training	cancer	41224	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_8_Zeiss	0	1	Training	cancer	52778	AGGC22	G3,G4,G5,Normal,Stroma			
+Subset3_Train_9_Akoya	0	1	Training	cancer	33271	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_9_KFBio	0	1	Training	cancer	37794	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_9_Leica	0	1	Training	cancer	29453	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_9_Olympus	0	1	Validation	cancer	27991	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_9_Philips	0	1	Training	cancer	34521	AGGC22	G3,G4,Normal,Stroma			
+Subset3_Train_9_Zeiss	0	1	Training	cancer	46410	AGGC22	G3,G4,Normal,Stroma			
+slide001_core003	0	1	Training	cancer	78	Gleason19		4.0	4.0	0,4
+slide001_core004	0	1	Training	cancer	76	Gleason19		5.0	5.0	0,3,4
+slide001_core005	0	1	Training	cancer	79	Gleason19		6.0	6.0	0,4
+slide001_core006	0	1	Training	cancer	85	Gleason19		4.0	4.0	0,4
+slide001_core007	0	1	Training	cancer	87	Gleason19		4.0	4.0	0,3,4
+slide001_core008	0	1	Training	cancer	81	Gleason19		4.0	4.0	0,3,4,5
+slide001_core009	0	1	Testing	cancer	82	Gleason19		4.0	4.0	0,1,3,4,5
+slide001_core010	0	1	Training	cancer	84	Gleason19		5.0	5.0	0,1,4,5
+slide001_core011	0	1	Training	cancer	75	Gleason19		4.0	4.0	0,1,3,4
+slide001_core012	0	1	Testing	cancer	79	Gleason19		4.0	4.0	0,1,3,4
+slide001_core014	0	1	Validation	cancer	78	Gleason19		4.0	4.0	0,3,4
+slide001_core018	0	1	Training	cancer	83	Gleason19		4.0	4.0	0,3
+slide001_core030	0	1	Training	cancer	96	Gleason19		5.0	5.0	0,4,6
+slide001_core037	0	1	Training	cancer	77	Gleason19		4.0	4.0	0,4
+slide001_core038	0	1	Training	cancer	76	Gleason19		5.0	5.0	0,1,3,4,6
+slide001_core039	0	1	Testing	cancer	80	Gleason19		4.0	4.0	0,1,4
+slide001_core040	0	1	Validation	cancer	80	Gleason19		5.0	4.0	0,1,4,6
+slide001_core041	0	1	Training	cancer	86	Gleason19		6.0	6.0	0,3,4
+slide001_core045	0	1	Validation	cancer	83	Gleason19		4.0	4.0	0,4
+slide001_core046	0	1	Testing	cancer	74	Gleason19		4.0	4.0	0,1,4
+slide001_core049	0	1	Training	cancer	79	Gleason19		4.0	3.0	0,1,3,4
+slide001_core055	0	1	Training	cancer	74	Gleason19		3.0	3.0	0,3,4
+slide001_core059	0	1	Training	cancer	76	Gleason19		6.0	6.0	0,1,3,4
+slide001_core065	0	1	Training	cancer	62	Gleason19		5.0	5.0	0,1,3,4
+slide001_core066	0	1	Testing	cancer	72	Gleason19		4.0	4.0	0,1,3,4
+slide001_core067	0	1	Validation	cancer	79	Gleason19		5.0	5.0	0,3,4
+slide001_core069	0	1	Training	cancer	78	Gleason19		4.0	4.0	0,3
+slide001_core070	0	1	Training	cancer	78	Gleason19		5.0	5.0	0,1,3,4
+slide001_core077	0	1	Training	cancer	94	Gleason19		5.0	5.0	0,3,4
+slide001_core079	0	1	Training	cancer	85	Gleason19		4.0	4.0	0,1,3,4
+slide001_core083	0	1	Testing	cancer	78	Gleason19		4.0	4.0	0,3,4
+slide001_core086	0	1	Training	cancer	79	Gleason19		5.0	5.0	0,3,4
+slide001_core095	0	1	Training	cancer	71	Gleason19		4.0	4.0	0,3,4
+slide001_core098	0	1	Testing	cancer	77	Gleason19		4.0	4.0	0,1,3,4
+slide001_core109	0	1	Training	cancer	77	Gleason19		4.0	4.0	0,3,4
+slide001_core110	0	1	Training	cancer	77	Gleason19		5.0	5.0	0,1,4,5
+slide001_core111	0	1	Training	cancer	84	Gleason19		6.0	6.0	0,1,3,4
+slide001_core112	0	1	Training	cancer	68	Gleason19		5.0	5.0	0,3,4
+slide001_core134	0	1	Training	cancer	72	Gleason19		5.0	5.0	0,1,3,4
+slide001_core145	0	1	Training	cancer	67	Gleason19		4.0	4.0	0,4,5
+slide001_core146	0	1	Training	cancer	74	Gleason19		5.0	5.0	0,1,4
+slide001_core156	0	1	Training	cancer	75	Gleason19		5.0	5.0	0,1,3,4
+slide001_core159	0	1	Training	cancer	75	Gleason19		6.0	6.0	0,3,4,5
+slide001_core160	0	1	Training	cancer	78	Gleason19		6.0	6.0	0,3,4,5
+slide002_core002	0	1	Training	cancer	76	Gleason19		5.0	5.0	0,1,3,4
+slide002_core009	0	1	Testing	cancer	76	Gleason19		6.0	6.0	0,1,4,5,6
+slide002_core010	0	1	Training	cancer	79	Gleason19		5.0	5.0	0,1,4,5,6
+slide002_core012	0	0	Training	benign	79	Gleason19		5.0	0.0	0,1,6
+slide002_core017	0	1	Training	cancer	81	Gleason19		6.0	6.0	0,1,3,4
+slide002_core025	0	1	Training	cancer	79	Gleason19		4.0	4.0	0,1,4
+slide002_core026	0	1	Training	cancer	76	Gleason19		6.0	6.0	0,1,4,6
+slide002_core030	0	0	Training	benign	76	Gleason19		5.0	0.0	0,1,6
+slide002_core033	0	1	Training	cancer	83	Gleason19		6.0	6.0	0,1,3,4,5,6
+slide002_core039	0	1	Training	cancer	69	Gleason19		5.0	5.0	0,1,3,4
+slide002_core041	0	1	Training	cancer	75	Gleason19		5.0	5.0	0,1,4,5,6
+slide002_core042	0	1	Training	cancer	74	Gleason19		6.0	6.0	0,1,3,4,5,6
+slide002_core050	0	1	Training	cancer	69	Gleason19		5.0	5.0	0,1,3,4,6
+slide002_core051	0	1	Training	cancer	71	Gleason19		5.0	5.0	0,1,3,4
+slide002_core052	0	1	Training	cancer	73	Gleason19		6.0	6.0	0,1,3,4
+slide002_core055	0	1	Training	cancer	75	Gleason19		4.0	4.0	0,1,4
+slide002_core056	0	1	Validation	cancer	69	Gleason19		4.0	4.0	0,3,4
+slide002_core062	0	1	Training	cancer	80	Gleason19		5.0	5.0	0,1,3,4
+slide002_core067	0	1	Training	cancer	72	Gleason19		3.0	2.0	0,1,3,4
+slide002_core071	0	1	Training	cancer	70	Gleason19		5.0	5.0	0,3,4
+slide002_core072	0	1	Training	cancer	71	Gleason19		5.0	5.0	0,1,4
+slide002_core073	0	1	Training	cancer	80	Gleason19		5.0	5.0	0,4,5
+slide002_core074	0	1	Testing	cancer	78	Gleason19		5.0	5.0	0,1,4,5
+slide002_core079	0	1	Validation	cancer	80	Gleason19		4.0	4.0	0,1,4
+slide002_core080	0	1	Training	cancer	76	Gleason19		6.0	6.0	0,1,3,4,5
+slide002_core081	0	1	Training	cancer	75	Gleason19		4.0	4.0	0,1,3,4
+slide002_core082	0	1	Training	cancer	69	Gleason19		5.0	5.0	0,1,3,4
+slide002_core084	0	1	Training	cancer	79	Gleason19		4.0	4.0	0,1,3,4
+slide002_core096	0	1	Training	cancer	80	Gleason19		5.0	5.0	0,1,3
+slide002_core099	0	1	Validation	cancer	65	Gleason19		5.0	5.0	0,1,3
+slide002_core116	0	1	Training	cancer	78	Gleason19		4.0	4.0	0,1,3,4
+slide002_core123	0	1	Validation	cancer	78	Gleason19		4.0	4.0	0,1,3
+slide002_core124	0	1	Training	cancer	71	Gleason19		4.0	4.0	0,3,4
+slide002_core126	0	1	Training	cancer	79	Gleason19		5.0	5.0	0,1,3,4,5
+slide002_core139	0	1	Training	cancer	78	Gleason19		5.0	5.0	0,1,3,4,5
+slide002_core140	0	1	Training	cancer	82	Gleason19		6.0	6.0	0,4,5
+slide002_core143	0	1	Training	cancer	76	Gleason19		5.0	5.0	0,1,4,5,6
+slide002_core144	0	1	Training	cancer	75	Gleason19		5.0	5.0	0,1,4,5
+slide002_core145	0	1	Testing	cancer	73	Gleason19		5.0	4.0	0,1,3
+slide002_core150	0	1	Training	cancer	77	Gleason19		5.0	5.0	0,3,4
+slide003_core004	0	1	Training	cancer	73	Gleason19		5.0	5.0	0,1,3,4,6
+slide003_core005	0	1	Training	cancer	79	Gleason19		5.0	5.0	0,1,3,4
+slide003_core010	0	1	Training	cancer	64	Gleason19		5.0	5.0	0,1,3,4,6
+slide003_core023	0	1	Training	cancer	74	Gleason19		4.0	4.0	0,3,4
+slide003_core031	0	1	Training	cancer	73	Gleason19		5.0	5.0	0,1,3,4
+slide003_core037	0	1	Training	cancer	77	Gleason19		5.0	5.0	0,3,4
+slide003_core038	0	1	Training	cancer	74	Gleason19		5.0	5.0	0,1,3,4,5
+slide003_core044	0	1	Training	cancer	74	Gleason19		4.0	4.0	0,3,4
+slide003_core045	0	1	Training	cancer	61	Gleason19		4.0	4.0	0,1,3,4,5
+slide003_core046	0	1	Training	cancer	77	Gleason19		6.0	6.0	0,1,3,4,5,6
+slide003_core054	0	1	Training	cancer	75	Gleason19		5.0	5.0	0,1,3
+slide003_core055	0	1	Training	cancer	66	Gleason19		5.0	5.0	0,1,3,4
+slide003_core056	0	1	Training	cancer	77	Gleason19		5.0	5.0	0,3,4
+slide003_core065	0	1	Validation	cancer	78	Gleason19		4.0	2.0	0,1,3,4
+slide003_core067	0	1	Training	cancer	73	Gleason19		5.0	5.0	0,1,3,4,6
+slide003_core068	0	1	Training	cancer	68	Gleason19		5.0	5.0	0,1,4,5
+slide003_core069	0	1	Training	cancer	78	Gleason19		4.0	4.0	0,3
+slide003_core075	0	1	Testing	cancer	73	Gleason19		4.0	4.0	0,1,3,4
+slide003_core077	0	1	Training	cancer	75	Gleason19		4.0	4.0	0,3
+slide003_core080	0	1	Training	cancer	75	Gleason19		5.0	5.0	0,1,3,4,6
+slide003_core083	0	1	Training	cancer	77	Gleason19		5.0	5.0	0,3,4
+slide003_core092	0	1	Training	cancer	69	Gleason19		4.0	4.0	0,1,4,5
+slide003_core095	0	1	Training	cancer	77	Gleason19		3.0	3.0	0,1,4
+slide003_core096	0	1	Training	cancer	75	Gleason19		4.0	4.0	0,1,4,5,6
+slide003_core097	0	1	Training	cancer	61	Gleason19		3.0	3.0	0,3,4
+slide003_core098	0	1	Testing	cancer	60	Gleason19		3.0	3.0	0,4
+slide003_core107	0	1	Training	cancer	76	Gleason19		4.0	4.0	0,3,4
+slide003_core108	0	1	Training	cancer	71	Gleason19		5.0	5.0	0,1,3,4
+slide003_core114	0	1	Validation	cancer	74	Gleason19		6.0	3.0	0,1,3,4,6
+slide003_core117	0	1	Validation	cancer	78	Gleason19		4.0	4.0	0,1,3,4
+slide003_core122	0	1	Training	cancer	72	Gleason19		5.0	5.0	0,1,4,6
+slide003_core125	0	1	Training	cancer	77	Gleason19		4.0	4.0	0,1,3,4
+slide003_core129	0	1	Training	cancer	64	Gleason19		4.0	2.0	0,3,6
+slide003_core133	0	1	Testing	cancer	75	Gleason19		5.0	5.0	0,1,3,4,5
+slide003_core134	0	0	Training	benign	54	Gleason19		4.0	0.0	0,1
+slide003_core135	0	1	Validation	cancer	78	Gleason19		4.0	3.0	0,1,3,4
+slide003_core136	0	1	Validation	cancer	67	Gleason19		6.0	6.0	0,1,3,4,5,6
+slide005_core009	0	0	Training	benign	69	Gleason19		6.0	0.0	0,1,6
+slide005_core012	0	1	Training	cancer	76	Gleason19		4.0	4.0	0,1,3,4
+slide005_core017	0	1	Training	cancer	78	Gleason19		4.0	4.0	0,4
+slide005_core018	0	1	Testing	cancer	78	Gleason19		4.0	4.0	0,1,3,4
+slide005_core021	0	1	Training	cancer	76	Gleason19		4.0	4.0	0,3,4
+slide005_core029	0	1	Training	cancer	78	Gleason19		5.0	5.0	0,1,3,4
+slide005_core033	0	1	Validation	cancer	78	Gleason19		5.0	4.0	0,1,3,4
+slide005_core034	0	1	Training	cancer	71	Gleason19		5.0	5.0	0,1,3,4
+slide005_core035	0	1	Training	cancer	82	Gleason19		4.0	4.0	0,1,3,4
+slide005_core038	0	1	Training	cancer	77	Gleason19		5.0	5.0	0,1,3,4
+slide005_core041	0	1	Training	cancer	82	Gleason19		6.0	6.0	0,1,3,4,6
+slide005_core045	0	1	Training	cancer	67	Gleason19		4.0	4.0	0,1,4,5
+slide005_core046	0	1	Training	cancer	79	Gleason19		4.0	4.0	0,1,4
+slide005_core049	0	1	Training	cancer	78	Gleason19		4.0	4.0	0,1,3,4
+slide005_core051	0	1	Training	cancer	78	Gleason19		4.0	4.0	0,1,3,4,5
+slide005_core057	0	1	Training	cancer	72	Gleason19		4.0	4.0	0,3,4
+slide005_core058	0	1	Training	cancer	78	Gleason19		5.0	5.0	0,4
+slide005_core063	0	1	Training	cancer	81	Gleason19		6.0	6.0	0,1,3,4
+slide005_core064	0	1	Validation	cancer	81	Gleason19		5.0	5.0	0,1,3,4,5
+slide005_core069	0	1	Training	cancer	87	Gleason19		6.0	6.0	0,1,3,4
+slide005_core073	0	1	Training	cancer	81	Gleason19		5.0	5.0	0,1,3,4,5
+slide005_core074	0	1	Testing	cancer	81	Gleason19		6.0	6.0	0,1,3
+slide005_core087	0	1	Training	cancer	78	Gleason19		5.0	5.0	0,1,3,4
+slide005_core088	0	1	Training	cancer	76	Gleason19		4.0	4.0	0,1,4
+slide005_core090	0	1	Training	cancer	77	Gleason19		5.0	1.0	0,1,4,6
+slide005_core091	0	1	Testing	cancer	71	Gleason19		4.0	4.0	0,3,4,5
+slide005_core092	0	1	Training	cancer	76	Gleason19		5.0	5.0	0,1,3,4,5
+slide005_core093	0	1	Training	cancer	78	Gleason19		4.0	4.0	0,3,4,5
+slide005_core094	0	1	Training	cancer	75	Gleason19		5.0	5.0	0,1,3,4
+slide005_core097	0	1	Training	cancer	75	Gleason19		6.0	4.0	0,1,4
+slide005_core101	0	0	Training	benign	69	Gleason19		4.0	0.0	0,1
+slide005_core102	0	0	Training	benign	78	Gleason19		4.0	0.0	0,1
+slide005_core104	0	0	Testing	benign	60	Gleason19		4.0	0.0	0,1,6
+slide005_core111	0	1	Training	cancer	85	Gleason19		4.0	4.0	0,4
+slide005_core112	0	1	Training	cancer	74	Gleason19		5.0	4.0	0,4,5
+slide005_core117	0	1	Validation	cancer	71	Gleason19		4.0	4.0	0,3,4
+slide005_core118	0	1	Training	cancer	73	Gleason19		4.0	4.0	0,3,4
+slide005_core122	0	1	Training	cancer	77	Gleason19		5.0	5.0	0,1,3,4
+slide005_core127	0	1	Validation	cancer	84	Gleason19		4.0	4.0	0,3,4
+slide005_core131	0	1	Training	cancer	80	Gleason19		5.0	5.0	0,3
+slide005_core132	0	1	Training	cancer	79	Gleason19		4.0	4.0	0,3,4
+slide005_core133	0	1	Training	cancer	71	Gleason19		4.0	4.0	0,3
+slide005_core140	0	1	Training	cancer	74	Gleason19		6.0	5.0	0,1,3,4
+slide005_core147	0	1	Training	cancer	73	Gleason19		5.0	5.0	0,1,3,4
+slide005_core154	0	1	Training	cancer	79	Gleason19		5.0	5.0	0,1,3
+slide005_core159	0	1	Training	cancer	82	Gleason19		4.0	1.0	0,1,4
+slide006_core003	0	1	Training	cancer	74	Gleason19		5.0	5.0	0,1,3,4
+slide006_core004	0	1	Training	cancer	78	Gleason19		5.0	5.0	0,4
+slide006_core007	0	1	Training	cancer	77	Gleason19		4.0	4.0	0,1,3,4
+slide006_core010	0	1	Training	cancer	87	Gleason19		5.0	5.0	0,1,4,5
+slide006_core011	0	1	Training	cancer	75	Gleason19		6.0	6.0	0,1,3,4,5,6
+slide006_core012	0	1	Training	cancer	77	Gleason19		5.0	5.0	0,1,3,4,5
+slide006_core015	0	1	Training	cancer	77	Gleason19		4.0	4.0	0,1,3,4
+slide006_core016	0	1	Training	cancer	70	Gleason19		5.0	5.0	0,1,3,4,6
+slide006_core019	0	1	Training	cancer	62	Gleason19		5.0	5.0	0,3,4
+slide006_core023	0	1	Testing	cancer	78	Gleason19		5.0	5.0	0,1,3,4
+slide006_core029	0	1	Testing	cancer	77	Gleason19		5.0	5.0	0,1,3
+slide006_core044	0	1	Training	cancer	75	Gleason19		4.0	4.0	0,3,4
+slide006_core046	0	1	Training	cancer	78	Gleason19		5.0	2.0	0,1,3
+slide006_core047	0	1	Training	cancer	82	Gleason19		4.0	4.0	0,3,4
+slide006_core048	0	1	Training	cancer	76	Gleason19		4.0	4.0	0,3,4
+slide006_core058	0	1	Training	cancer	78	Gleason19		4.0	4.0	0,3,4
+slide006_core066	0	1	Training	cancer	80	Gleason19		5.0	5.0	0,1,3,4,6
+slide006_core071	0	1	Training	cancer	76	Gleason19		4.0	4.0	0,1,3
+slide006_core077	0	1	Training	cancer	78	Gleason19		5.0	5.0	0,1,3,4
+slide006_core078	0	1	Validation	cancer	77	Gleason19		5.0	5.0	0,1,3,4
+slide006_core082	0	1	Training	cancer	79	Gleason19		5.0	5.0	0,3,4
+slide006_core083	0	1	Training	cancer	71	Gleason19		6.0	6.0	0,3,4
+slide006_core084	0	1	Training	cancer	80	Gleason19		6.0	6.0	0,1,3,4
+slide006_core086	0	1	Training	cancer	61	Gleason19		4.0	3.0	0,1,3,4
+slide006_core087	0	1	Training	cancer	74	Gleason19		6.0	5.0	0,1,3,4,6
+slide006_core088	0	1	Testing	cancer	73	Gleason19		5.0	5.0	0,1,3
+slide006_core089	0	1	Training	cancer	78	Gleason19		5.0	5.0	0,3,4
+slide006_core090	0	1	Training	cancer	73	Gleason19		5.0	5.0	0,1,3,4
+slide006_core093	0	1	Training	cancer	76	Gleason19		5.0	5.0	0,1,3,4
+slide006_core098	0	1	Validation	cancer	79	Gleason19		5.0	5.0	0,1,3,4
+slide006_core100	0	1	Validation	cancer	73	Gleason19		5.0	5.0	0,1,3,4
+slide006_core101	0	1	Testing	cancer	77	Gleason19		5.0	5.0	0,1,3,4,5
+slide006_core102	0	1	Training	cancer	82	Gleason19		5.0	5.0	0,1,3,4,5
+slide006_core105	0	1	Testing	cancer	78	Gleason19		6.0	6.0	0,1,3
+slide006_core108	0	1	Training	cancer	79	Gleason19		4.0	4.0	0,1,3
+slide006_core109	0	1	Training	cancer	66	Gleason19		5.0	5.0	0,1,3,4
+slide006_core110	0	1	Training	cancer	74	Gleason19		6.0	6.0	0,1,3,4,5,6
+slide006_core113	0	1	Training	cancer	71	Gleason19		5.0	5.0	0,1,3,4,5,6
+slide006_core114	0	1	Training	cancer	69	Gleason19		5.0	5.0	0,1,3,4,5
+slide006_core115	0	1	Training	cancer	77	Gleason19		6.0	6.0	0,3,4
+slide006_core116	0	1	Training	cancer	70	Gleason19		5.0	5.0	0,3,4
+slide006_core120	0	1	Training	cancer	71	Gleason19		6.0	6.0	0,1,3,4
+slide006_core125	0	1	Training	cancer	84	Gleason19		6.0	6.0	0,1,3,4,6
+slide006_core129	0	1	Training	cancer	81	Gleason19		6.0	6.0	0,1,3,4,5,6
+slide006_core130	0	1	Testing	cancer	79	Gleason19		5.0	5.0	0,1,3,4,6
+slide006_core136	0	1	Training	cancer	81	Gleason19		5.0	5.0	0,1,3,4
+slide006_core141	0	1	Training	cancer	79	Gleason19		5.0	5.0	0,1,4
+slide006_core142	0	1	Training	cancer	80	Gleason19		5.0	5.0	0,1,4,5
+slide006_core155	0	1	Training	cancer	71	Gleason19		6.0	6.0	0,1,3,4,5,6
+slide007_core002	0	1	Training	cancer	82	Gleason19		6.0	6.0	0,1,3,4
+slide007_core005	0	1	Training	cancer	80	Gleason19		5.0	5.0	0,4,5
+slide007_core006	0	1	Validation	cancer	78	Gleason19		5.0	5.0	0,3,4,5
+slide007_core008	0	1	Training	cancer	80	Gleason19		5.0	5.0	0,3,4,6
+slide007_core013	0	1	Training	cancer	79	Gleason19		5.0	4.0	0,1,3,4,5,6
+slide007_core014	0	1	Training	cancer	79	Gleason19		5.0	5.0	0,4,5
+slide007_core015	0	1	Training	cancer	80	Gleason19		5.0	5.0	0,1,3,4
+slide007_core016	0	1	Training	cancer	75	Gleason19		5.0	5.0	0,1,3,4,5,6
+slide007_core024	0	1	Training	cancer	76	Gleason19		5.0	4.0	0,1,3,4
+slide007_core028	0	1	Training	cancer	73	Gleason19		5.0	5.0	0,3,4,5,6
+slide007_core031	0	1	Training	cancer	77	Gleason19		5.0	5.0	0,1,3
+slide007_core033	0	1	Training	cancer	77	Gleason19		5.0	5.0	0,1,3,4
+slide007_core038	0	1	Training	cancer	82	Gleason19		4.0	4.0	0,1,3
+slide007_core043	0	1	Training	cancer	80	Gleason19		6.0	6.0	0,4,5
+slide007_core044	0	1	Training	cancer	80	Gleason19		6.0	6.0	0,1,4,5,6
+slide007_core046	0	1	Training	cancer	79	Gleason19		5.0	5.0	0,1,3,4,6
+slide007_core047	0	1	Training	cancer	79	Gleason19		6.0	6.0	0,1,3,4
+slide007_core048	0	1	Testing	cancer	77	Gleason19		6.0	6.0	0,1,3,4,5
+slide007_core055	0	1	Training	cancer	77	Gleason19		5.0	1.0	0,1,3,6
+slide007_core056	0	0	Training	benign	74	Gleason19		5.0	0.0	0,1,6
+slide007_core057	0	0	Training	benign	89	Gleason19		5.0	0.0	0,1,6
+slide007_core070	0	0	Training	benign	70	Gleason19		5.0	0.0	0,1,6
+slide007_core078	0	0	Training	benign	67	Gleason19		5.0	0.0	0,1,6
+slide007_core093	0	0	Training	benign	80	Gleason19		5.0	0.0	0,1,6
+slide007_core107	0	0	Training	benign	77	Gleason19		5.0	0.0	0,1,6
+slide007_core146	0	1	Validation	cancer	79	Gleason19		5.0	5.0	0,1,3,4,6
+slide007_core149	0	0	Training	benign	65	Gleason19		5.0	0.0	0,1,6
+slide007_core150	0	0	Training	benign	75	Gleason19		5.0	0.0	0,1,6
+GTEX-111CU-1526	0	0	Training	benign	18535	GTEx_Prostate				
+GTEX-111VG-1826	0	0	Training	benign	7344	GTEx_Prostate				
+GTEX-111YS-1726	0	0	Training	benign	4805	GTEx_Prostate				
+GTEX-117YX-1526	0	0	Validation	benign	8234	GTEx_Prostate				
+GTEX-1192W-2126	0	0	Training	benign	7611	GTEx_Prostate				
+GTEX-11DXZ-1826	0	0	Testing	benign	5740	GTEx_Prostate				
+GTEX-11DYG-2526	0	0	Training	benign	9387	GTEx_Prostate				
+GTEX-11DZ1-2626	0	0	Validation	benign	6864	GTEx_Prostate				
+GTEX-11EQ9-1726	0	0	Training	benign	9272	GTEx_Prostate				
+GTEX-11LCK-0626	0	0	Testing	benign	7509	GTEx_Prostate				
+GTEX-11NSD-0826	0	0	Training	benign	7253	GTEx_Prostate				
+GTEX-11ONC-0626	0	0	Training	benign	11031	GTEx_Prostate				
+GTEX-11P7K-0626	0	0	Training	benign	5838	GTEx_Prostate				
+GTEX-11P82-1126	0	0	Training	benign	9968	GTEx_Prostate				
+GTEX-1212Z-1226	0	0	Training	benign	9345	GTEx_Prostate				
+GTEX-12584-2826	0	0	Training	benign	2643	GTEx_Prostate				
+GTEX-12BJ1-1226	0	0	Training	benign	11138	GTEx_Prostate				
+GTEX-12C56-1326	0	0	Validation	benign	10003	GTEx_Prostate				
+GTEX-12C56-5007	0	0	Training	benign	2727	GTEx_Prostate				
+GTEX-12WSL-1926	0	0	Training	benign	9868	GTEx_Prostate				
+GTEX-12WSN-1126	0	0	Training	benign	3864	GTEx_Prostate				
+GTEX-12WSN-5007	0	0	Training	benign	1614	GTEx_Prostate				
+GTEX-12ZZY-2526	0	0	Training	benign	4641	GTEx_Prostate				
+GTEX-13111-1326	0	0	Training	benign	8954	GTEx_Prostate				
+GTEX-1314G-1426	0	0	Validation	benign	12931	GTEx_Prostate				
+GTEX-131XE-1326	0	0	Testing	benign	9273	GTEx_Prostate				
+GTEX-131XF-1926	0	0	Training	benign	5801	GTEx_Prostate				
+GTEX-131XF-5013	0	0	Training	benign	4083	GTEx_Prostate				
+GTEX-132NY-2826	0	0	Training	benign	6584	GTEx_Prostate				
+GTEX-132QS-1126	0	0	Training	benign	2885	GTEx_Prostate				
+GTEX-1339X-2026	0	0	Training	benign	6609	GTEx_Prostate				
+GTEX-1399R-0526	0	0	Training	benign	16812	GTEx_Prostate				
+GTEX-139T6-1526	0	0	Training	benign	7033	GTEx_Prostate				
+GTEX-139TU-2826	0	0	Testing	benign	7071	GTEx_Prostate				
+GTEX-13CZU-1326	0	0	Training	benign	4108	GTEx_Prostate				
+GTEX-13CZV-2226	0	0	Training	benign	13516	GTEx_Prostate				
+GTEX-13FLV-1726	0	0	Training	benign	9497	GTEx_Prostate				
+GTEX-13FTW-1226	0	0	Training	benign	11956	GTEx_Prostate				
+GTEX-13NYS-1026	0	0	Training	benign	9970	GTEx_Prostate				
+GTEX-13NZA-2226	0	0	Training	benign	14701	GTEx_Prostate				
+GTEX-13O1R-2226	0	0	Training	benign	5971	GTEx_Prostate				
+GTEX-13O21-1126	0	0	Training	benign	4625	GTEx_Prostate				
+GTEX-13O61-1726	0	0	Validation	benign	3502	GTEx_Prostate				
+GTEX-13OVG-1826	0	0	Training	benign	10144	GTEx_Prostate				
+GTEX-13OVG-5013	0	0	Training	benign	539	GTEx_Prostate				
+GTEX-13OVK-1326	0	0	Validation	benign	5810	GTEx_Prostate				
+GTEX-13OW6-2826	0	0	Testing	benign	7283	GTEx_Prostate				
+GTEX-13OW8-0426	0	0	Training	benign	6937	GTEx_Prostate				
+GTEX-13PVQ-2626	0	0	Training	benign	7520	GTEx_Prostate				
+GTEX-13RTJ-2126	0	0	Training	benign	14043	GTEx_Prostate				
+GTEX-13RTK-1126	0	0	Training	benign	7908	GTEx_Prostate				
+GTEX-13S86-1826	0	0	Training	benign	7807	GTEx_Prostate				
+GTEX-144GM-0826	0	0	Training	benign	9962	GTEx_Prostate				
+GTEX-144GN-1526	0	0	Training	benign	5429	GTEx_Prostate				
+GTEX-145LU-2126	0	0	Training	benign	6496	GTEx_Prostate				
+GTEX-145LV-1226	0	0	Training	benign	3611	GTEx_Prostate				
+GTEX-145MN-2126	0	0	Training	benign	8378	GTEx_Prostate				
+GTEX-146FQ-1726	0	0	Testing	benign	5063	GTEx_Prostate				
+GTEX-147JS-2826	0	0	Training	benign	6853	GTEx_Prostate				
+GTEX-148VJ-1826	0	0	Training	benign	11411	GTEx_Prostate				
+GTEX-14A6H-5016	0	0	Testing	benign	1529	GTEx_Prostate				
+GTEX-14B4R-1526	0	0	Training	benign	7320	GTEx_Prostate				
+GTEX-14BMV-2326	0	0	Training	benign	5031	GTEx_Prostate				
+GTEX-14DAR-1026	0	0	Testing	benign	10563	GTEx_Prostate				
+GTEX-14E6E-1126	0	0	Training	benign	15087	GTEx_Prostate				
+GTEX-14ICK-1826	0	0	Training	benign	8248	GTEx_Prostate				
+GTEX-14ICL-1426	0	0	Training	benign	4509	GTEx_Prostate				
+GTEX-14PHX-1726	0	0	Training	benign	6087	GTEx_Prostate				
+GTEX-14PJ2-2126	0	0	Training	benign	5908	GTEx_Prostate				
+GTEX-14PJ3-1726	0	0	Training	benign	5463	GTEx_Prostate				
+GTEX-14PJ4-1226	0	0	Training	benign	8173	GTEx_Prostate				
+GTEX-14PJO-2826	0	0	Training	benign	5972	GTEx_Prostate				
+GTEX-14PN4-2426	0	0	Training	benign	6608	GTEx_Prostate				
+GTEX-15CHR-1226	0	0	Testing	benign	8052	GTEx_Prostate				
+GTEX-15F5U-0526	0	0	Training	benign	6939	GTEx_Prostate				
+GTEX-15F5U-5004	0	0	Testing	benign	508	GTEx_Prostate				
+GTEX-15G1A-1326	0	0	Testing	benign	3972	GTEx_Prostate				
+GTEX-15RIE-1426	0	0	Validation	benign	4980	GTEx_Prostate				
+GTEX-15RIF-1526	0	0	Training	benign	4307	GTEx_Prostate				
+GTEX-15RJ7-1626	0	0	Training	benign	7425	GTEx_Prostate				
+GTEX-15SHV-1826	0	0	Training	benign	3478	GTEx_Prostate				
+GTEX-15SHW-2726	0	0	Training	benign	5152	GTEx_Prostate				
+GTEX-15TU5-2326	0	0	Validation	benign	7961	GTEx_Prostate				
+GTEX-15UKP-0626	0	0	Training	benign	10298	GTEx_Prostate				
+GTEX-16AAH-0526	0	0	Validation	benign	7590	GTEx_Prostate				
+GTEX-16MTA-1426	0	0	Training	benign	14077	GTEx_Prostate				
+GTEX-16NFA-1726	0	0	Training	benign	8858	GTEx_Prostate				
+GTEX-16XZY-1826	0	1	Training	cancer	4962	GTEx_Prostate				
+GTEX-16YQH-2326	0	0	Training	benign	5567	GTEx_Prostate				
+GTEX-16Z82-2526	0	0	Training	benign	5114	GTEx_Prostate				
+GTEX-178AV-0426	0	0	Training	benign	12391	GTEx_Prostate				
+GTEX-17EUY-2026	0	0	Training	benign	7218	GTEx_Prostate				
+GTEX-17F9E-1726	0	0	Testing	benign	6011	GTEx_Prostate				
+GTEX-17F9E-5016	0	0	Validation	benign	955	GTEx_Prostate				
+GTEX-17GQL-1826	0	0	Training	benign	5393	GTEx_Prostate				
+GTEX-17GQL-5016	0	0	Training	benign	2748	GTEx_Prostate				
+GTEX-17HGU-2226	0	0	Training	benign	6151	GTEx_Prostate				
+GTEX-17HHE-1126	0	0	Training	benign	10505	GTEx_Prostate				
+GTEX-17KNJ-0126	0	1	Training	cancer	8016	GTEx_Prostate				
+GTEX-17MF6-2226	0	0	Training	benign	6618	GTEx_Prostate				
+GTEX-17MFQ-1326	0	0	Training	benign	5396	GTEx_Prostate				
+GTEX-183FY-1826	0	0	Validation	benign	6556	GTEx_Prostate				
+GTEX-18A66-2326	0	0	Training	benign	6317	GTEx_Prostate				
+GTEX-18A67-2026	0	1	Training	cancer	5285	GTEx_Prostate				
+GTEX-18A6Q-2526	0	0	Testing	benign	7044	GTEx_Prostate				
+GTEX-18QFQ-2026	0	0	Training	benign	6440	GTEx_Prostate				
+GTEX-1A3MV-0826	0	0	Training	benign	5875	GTEx_Prostate				
+GTEX-1AX8Z-2626	0	0	Training	benign	7839	GTEx_Prostate				
+GTEX-1AX9J-1426	0	0	Validation	benign	15772	GTEx_Prostate				
+GTEX-1AX9K-1526	0	0	Training	benign	3816	GTEx_Prostate				
+GTEX-1B8KE-1026	0	0	Training	benign	6821	GTEx_Prostate				
+GTEX-1B996-2226	0	0	Training	benign	11432	GTEx_Prostate				
+GTEX-1BAJH-0626	0	0	Training	benign	2987	GTEx_Prostate				
+GTEX-1C4CL-1826	0	0	Testing	benign	7065	GTEx_Prostate				
+GTEX-1CAMQ-2226	0	0	Validation	benign	8083	GTEx_Prostate				
+GTEX-1CAMR-1626	0	0	Training	benign	8053	GTEx_Prostate				
+GTEX-1CB4E-1726	0	0	Training	benign	10463	GTEx_Prostate				
+GTEX-1CB4I-1226	0	0	Training	benign	4918	GTEx_Prostate				
+GTEX-1EH9U-1826	0	0	Training	benign	3847	GTEx_Prostate				
+GTEX-1F5PK-1126	0	0	Validation	benign	6232	GTEx_Prostate				
+GTEX-1F75I-1926	0	0	Training	benign	4915	GTEx_Prostate				
+GTEX-1FIGZ-1426	0	0	Training	benign	8113	GTEx_Prostate				
+GTEX-1GL5R-1226	0	0	Training	benign	7715	GTEx_Prostate				
+GTEX-1GMR3-1826	0	0	Training	benign	4451	GTEx_Prostate				
+GTEX-1GMRU-2426	0	0	Training	benign	9037	GTEx_Prostate				
+GTEX-1GN1V-1926	0	0	Training	benign	6245	GTEx_Prostate				
+GTEX-1GN2E-2026	0	0	Training	benign	9915	GTEx_Prostate				
+GTEX-1GPI7-1626	0	0	Training	benign	6436	GTEx_Prostate				
+GTEX-1GZ4I-2226	0	0	Training	benign	8086	GTEx_Prostate				
+GTEX-1H11D-1726	0	0	Training	benign	8205	GTEx_Prostate				
+GTEX-1H1E6-0526	0	0	Training	benign	9496	GTEx_Prostate				
+GTEX-1H1ZS-2226	0	0	Training	benign	6643	GTEx_Prostate				
+GTEX-1H23P-2326	0	0	Training	benign	6642	GTEx_Prostate				
+GTEX-1H3NZ-2826	0	0	Training	benign	8854	GTEx_Prostate				
+GTEX-1HBPN-2126	0	0	Training	benign	6895	GTEx_Prostate				
+GTEX-1HSMP-1726	0	0	Training	benign	7766	GTEx_Prostate				
+GTEX-1I1GP-2026	0	0	Training	benign	7787	GTEx_Prostate				
+GTEX-1I1GR-2326	0	0	Testing	benign	9454	GTEx_Prostate				
+GTEX-1I1GU-1126	0	0	Training	benign	10709	GTEx_Prostate				
+GTEX-1I6K6-2126	0	0	Training	benign	3198	GTEx_Prostate				
+GTEX-1I6K6-5016	0	0	Training	benign	614	GTEx_Prostate				
+GTEX-1I6K7-2326	0	0	Training	benign	4661	GTEx_Prostate				
+GTEX-1IDJD-5019	0	0	Training	benign	1649	GTEx_Prostate				
+GTEX-1IDJF-2126	0	0	Training	benign	4608	GTEx_Prostate				
+GTEX-1IDJH-2426	0	0	Training	benign	6881	GTEx_Prostate				
+GTEX-1IKK5-2326	0	0	Validation	benign	11373	GTEx_Prostate				
+GTEX-1IL2U-2826	0	0	Training	benign	6409	GTEx_Prostate				
+GTEX-1J1R8-0726	0	0	Training	benign	6298	GTEx_Prostate				
+GTEX-1J8Q2-0726	0	0	Training	benign	10369	GTEx_Prostate				
+GTEX-1J8Q3-0926	0	0	Training	benign	8241	GTEx_Prostate				
+GTEX-1JJ6O-0726	0	0	Training	benign	5137	GTEx_Prostate				
+GTEX-1JK1U-0926	0	0	Training	benign	8282	GTEx_Prostate				
+GTEX-1JK1U-5004	0	0	Training	benign	3276	GTEx_Prostate				
+GTEX-1JKYN-0926	0	0	Training	benign	12044	GTEx_Prostate				
+GTEX-1JKYR-1726	0	0	Training	benign	4967	GTEx_Prostate				
+GTEX-1JMLX-1226	0	0	Testing	benign	10226	GTEx_Prostate				
+GTEX-1JMQK-2226	0	0	Training	benign	10659	GTEx_Prostate				
+GTEX-1K2DA-1226	0	0	Training	benign	10191	GTEx_Prostate				
+GTEX-1KAFJ-5010	0	0	Training	benign	1743	GTEx_Prostate				
+GTEX-1KANA-1026	0	0	Training	benign	10833	GTEx_Prostate				
+GTEX-1KANB-2026	0	0	Training	benign	6740	GTEx_Prostate				
+GTEX-1KWVE-1226	0	0	Training	benign	11871	GTEx_Prostate				
+GTEX-1KXAM-1126	0	0	Training	benign	11058	GTEx_Prostate				
+GTEX-1L5NE-1026	0	0	Testing	benign	7218	GTEx_Prostate				
+GTEX-1LBAC-1926	0	0	Testing	benign	6584	GTEx_Prostate				
+GTEX-1LC46-1526	0	0	Training	benign	8686	GTEx_Prostate				
+GTEX-1LG7Z-0826	0	0	Training	benign	3629	GTEx_Prostate				
+GTEX-1LSNM-1826	0	0	Training	benign	8529	GTEx_Prostate				
+GTEX-1MGNQ-2226	0	0	Testing	benign	9047	GTEx_Prostate				
+GTEX-1MUQO-1526	0	0	Training	benign	15357	GTEx_Prostate				
+GTEX-1N2DV-1226	0	0	Training	benign	8756	GTEx_Prostate				
+GTEX-1NSGN-2626	0	0	Training	benign	4573	GTEx_Prostate				
+GTEX-1OFPY-0426	0	0	Training	benign	8289	GTEx_Prostate				
+GTEX-1OJC3-1926	0	0	Testing	benign	3754	GTEx_Prostate				
+GTEX-1OKEX-1826	0	0	Training	benign	6932	GTEx_Prostate				
+GTEX-1PDJ9-1326	0	0	Training	benign	7665	GTEx_Prostate				
+GTEX-1PFEY-0626	0	0	Training	benign	11429	GTEx_Prostate				
+GTEX-1PIGE-1726	0	0	Training	benign	5405	GTEx_Prostate				
+GTEX-1PPH8-1426	0	0	Training	benign	5805	GTEx_Prostate				
+GTEX-1QCLY-1826	0	0	Validation	benign	3481	GTEx_Prostate				
+GTEX-1QL29-2226	0	0	Training	benign	7021	GTEx_Prostate				
+GTEX-1QP2A-1526	0	0	Validation	benign	8516	GTEx_Prostate				
+GTEX-1QP9N-1126	0	0	Training	benign	4993	GTEx_Prostate				
+GTEX-1R9K5-2426	0	0	Training	benign	6757	GTEx_Prostate				
+GTEX-1R9PM-1226	0	0	Testing	benign	9122	GTEx_Prostate				
+GTEX-1RAZA-2026	0	0	Training	benign	3234	GTEx_Prostate				
+GTEX-1RAZQ-0826	0	0	Training	benign	6125	GTEx_Prostate				
+GTEX-1RAZR-2326	0	0	Training	benign	6939	GTEx_Prostate				
+GTEX-1RB15-1826	0	0	Training	benign	7006	GTEx_Prostate				
+GTEX-1RMOY-1226	0	0	Training	benign	5292	GTEx_Prostate				
+GTEX-1RQED-1526	0	0	Training	benign	7089	GTEx_Prostate				
+GTEX-1S5ZA-1626	0	0	Training	benign	5176	GTEx_Prostate				
+GTEX-1S831-1226	0	0	Training	benign	9785	GTEx_Prostate				
+GTEX-1S83E-2026	0	0	Training	benign	6141	GTEx_Prostate				
+GTEX-NFK9-2226	0	0	Training	benign	4254	GTEx_Prostate				
+GTEX-NPJ8-2426	0	0	Training	benign	4911	GTEx_Prostate				
+GTEX-O5YT-2026	0	0	Validation	benign	3653	GTEx_Prostate				
+GTEX-O5YU-2226	0	0	Validation	benign	5836	GTEx_Prostate				
+GTEX-OHPJ-2026	0	0	Training	benign	3598	GTEx_Prostate				
+GTEX-OHPM-2026	0	0	Training	benign	3875	GTEx_Prostate				
+GTEX-OIZF-2026	0	0	Training	benign	4409	GTEx_Prostate				
+GTEX-OIZG-1626	0	0	Training	benign	3542	GTEx_Prostate				
+GTEX-OIZH-2026	0	0	Training	benign	2945	GTEx_Prostate				
+GTEX-OIZI-1826	0	0	Training	benign	4867	GTEx_Prostate				
+GTEX-OOBJ-2026	0	0	Training	benign	5924	GTEx_Prostate				
+GTEX-OOBK-2025	0	0	Training	benign	5708	GTEx_Prostate				
+GTEX-OXRL-2026	0	0	Testing	benign	5777	GTEx_Prostate				
+GTEX-OXRN-2126	0	0	Training	benign	4364	GTEx_Prostate				
+GTEX-P44G-2126	0	0	Training	benign	2872	GTEx_Prostate				
+GTEX-P44H-2326	0	0	Training	benign	4007	GTEx_Prostate				
+GTEX-P4PQ-2026	0	0	Training	benign	6983	GTEx_Prostate				
+GTEX-P4QR-2426	0	0	Training	benign	7513	GTEx_Prostate				
+GTEX-P4QS-2026	0	0	Training	benign	8703	GTEx_Prostate				
+GTEX-PLZ5-1426	0	0	Training	benign	4089	GTEx_Prostate				
+GTEX-PLZ6-1126	0	0	Training	benign	8698	GTEx_Prostate				
+GTEX-POYW-2526	0	0	Training	benign	7704	GTEx_Prostate				
+GTEX-PSDG-1926	0	0	Training	benign	7542	GTEx_Prostate				
+GTEX-PVOW-2326	0	0	Training	benign	7595	GTEx_Prostate				
+GTEX-PW2O-1126	0	0	Training	benign	8017	GTEx_Prostate				
+GTEX-Q2AH-1426	0	0	Training	benign	6694	GTEx_Prostate				
+GTEX-Q2AI-1126	0	0	Training	benign	7137	GTEx_Prostate				
+GTEX-QDVJ-1626	0	0	Training	benign	7743	GTEx_Prostate				
+GTEX-QDVN-1526	0	0	Training	benign	7204	GTEx_Prostate				
+GTEX-QEG4-2226	0	0	Training	benign	7569	GTEx_Prostate				
+GTEX-QEL4-2026	0	0	Training	benign	5860	GTEx_Prostate				
+GTEX-QLQ7-1326	0	0	Training	benign	12556	GTEx_Prostate				
+GTEX-QLQW-0926	0	0	Validation	benign	8301	GTEx_Prostate				
+GTEX-QMRM-1426	0	0	Training	benign	7946	GTEx_Prostate				
+GTEX-QV31-1026	0	0	Training	benign	7884	GTEx_Prostate				
+GTEX-QV44-1526	0	0	Training	benign	8990	GTEx_Prostate				
+GTEX-QXCU-2126	0	0	Validation	benign	8094	GTEx_Prostate				
+GTEX-R55C-1326	0	0	Training	benign	10107	GTEx_Prostate				
+GTEX-R55D-1726	0	0	Training	benign	5174	GTEx_Prostate				
+GTEX-R55E-2126	0	0	Training	benign	5545	GTEx_Prostate				
+GTEX-REY6-2126	0	0	Training	benign	7354	GTEx_Prostate				
+GTEX-RM2N-1126	0	0	Training	benign	7100	GTEx_Prostate				
+GTEX-RWSA-2026	0	0	Training	benign	7535	GTEx_Prostate				
+GTEX-S33H-1826	0	0	Training	benign	5767	GTEx_Prostate				
+GTEX-S3XE-1326	0	0	Training	benign	12815	GTEx_Prostate				
+GTEX-S4Q7-1026	0	0	Validation	benign	10158	GTEx_Prostate				
+GTEX-S4Z8-1426	0	0	Training	benign	11276	GTEx_Prostate				
+GTEX-S95S-1026	0	0	Training	benign	7566	GTEx_Prostate				
+GTEX-SNMC-0926	0	0	Validation	benign	6544	GTEx_Prostate				
+GTEX-SNOS-1026	0	0	Training	benign	6334	GTEx_Prostate				
+GTEX-SUCS-1126	0	0	Testing	benign	6998	GTEx_Prostate				
+GTEX-T2YK-2426	0	0	Training	benign	8437	GTEx_Prostate				
+GTEX-T5JC-1226	0	0	Training	benign	6312	GTEx_Prostate				
+GTEX-TKQ1-0826	0	0	Training	benign	5425	GTEx_Prostate				
+GTEX-U3ZM-0926	0	0	Training	benign	7340	GTEx_Prostate				
+GTEX-U412-2026	0	0	Training	benign	5350	GTEx_Prostate				
+GTEX-U4B1-1426	0	0	Training	benign	8591	GTEx_Prostate				
+GTEX-U8XE-2526	0	0	Testing	benign	6698	GTEx_Prostate				
+GTEX-UJMC-1426	0	0	Training	benign	6185	GTEx_Prostate				
+GTEX-UPJH-2226	0	0	Training	benign	4049	GTEx_Prostate				
+GTEX-UPK5-2526	0	0	Training	benign	7396	GTEx_Prostate				
+GTEX-V1D1-1926	0	0	Training	benign	4425	GTEx_Prostate				
+GTEX-V955-1826	0	0	Training	benign	14297	GTEx_Prostate				
+GTEX-VJYA-1226	0	0	Training	benign	6137	GTEx_Prostate				
+GTEX-WFG7-1826	0	0	Training	benign	9823	GTEx_Prostate				
+GTEX-WFG8-1826	0	0	Validation	benign	8763	GTEx_Prostate				
+GTEX-WFON-1626	0	0	Training	benign	10046	GTEx_Prostate				
+GTEX-WH7G-1726	0	0	Training	benign	6991	GTEx_Prostate				
+GTEX-WHPG-1926	0	0	Training	benign	4725	GTEx_Prostate				
+GTEX-WHSB-1426	0	0	Training	benign	7804	GTEx_Prostate				
+GTEX-WHWD-1626	0	0	Training	benign	5185	GTEx_Prostate				
+GTEX-WOFL-2126	0	0	Training	benign	6067	GTEx_Prostate				
+GTEX-WOFM-0326	0	0	Training	benign	6334	GTEx_Prostate				
+GTEX-WVJS-2626	0	0	Training	benign	6145	GTEx_Prostate				
+GTEX-WY7C-2026	0	0	Training	benign	6214	GTEx_Prostate				
+GTEX-WYJK-0626	0	0	Training	benign	6015	GTEx_Prostate				
+GTEX-X3Y1-1026	0	0	Training	benign	4974	GTEx_Prostate				
+GTEX-X585-2726	0	0	Training	benign	5139	GTEx_Prostate				
+GTEX-X5EB-1826	0	0	Training	benign	8768	GTEx_Prostate				
+GTEX-XAJ8-0626	0	0	Training	benign	6770	GTEx_Prostate				
+GTEX-XBEW-2226	0	0	Testing	benign	6098	GTEx_Prostate				
+GTEX-XGQ4-1826	0	0	Training	benign	6274	GTEx_Prostate				
+GTEX-XMK1-1026	0	0	Training	benign	6778	GTEx_Prostate				
+GTEX-XPT6-1526	0	0	Training	benign	6019	GTEx_Prostate				
+GTEX-XPVG-2026	0	0	Training	benign	4218	GTEx_Prostate				
+GTEX-XQ3S-2526	0	0	Training	benign	6341	GTEx_Prostate				
+GTEX-XQ8I-2526	0	0	Training	benign	5774	GTEx_Prostate				
+GTEX-XXEK-1226	0	0	Training	benign	9477	GTEx_Prostate				
+GTEX-Y111-2326	0	0	Training	benign	7338	GTEx_Prostate				
+GTEX-Y8E4-2126	0	0	Training	benign	8341	GTEx_Prostate				
+GTEX-Y9LG-1826	0	0	Testing	benign	9704	GTEx_Prostate				
+GTEX-YB5E-1826	0	0	Training	benign	13763	GTEx_Prostate				
+GTEX-YEC3-2226	0	0	Validation	benign	8424	GTEx_Prostate				
+GTEX-YEC4-1626	0	0	Training	benign	6988	GTEx_Prostate				
+GTEX-YF7O-1926	0	0	Testing	benign	9284	GTEx_Prostate				
+GTEX-YFCO-1626	0	0	Testing	benign	11663	GTEx_Prostate				
+GTEX-YJ89-2726	0	0	Training	benign	6980	GTEx_Prostate				
+GTEX-YJ8A-1126	0	0	Training	benign	7017	GTEx_Prostate				
+GTEX-ZA64-1126	0	0	Training	benign	11795	GTEx_Prostate				
+GTEX-ZAB4-2826	0	0	Training	benign	7287	GTEx_Prostate				
+GTEX-ZAB5-2226	0	0	Training	benign	10506	GTEx_Prostate				
+GTEX-ZDTT-1626	0	0	Testing	benign	9487	GTEx_Prostate				
+GTEX-ZDYS-1226	0	0	Training	benign	9562	GTEx_Prostate				
+GTEX-ZEX8-2026	0	0	Validation	benign	5677	GTEx_Prostate				
+GTEX-ZG7Y-2226	0	0	Training	benign	5714	GTEx_Prostate				
+GTEX-ZLFU-1726	0	0	Training	benign	8668	GTEx_Prostate				
+GTEX-ZTSS-0126	0	0	Training	benign	4589	GTEx_Prostate				
+GTEX-ZTX8-1026	0	0	Validation	benign	7040	GTEx_Prostate				
+GTEX-ZU9S-2726	0	0	Training	benign	7234	GTEx_Prostate				
+GTEX-ZV7C-1926	0	1	Training	cancer	10851	GTEx_Prostate				
+GTEX-ZVP2-0826	0	0	Training	benign	5374	GTEx_Prostate				
+GTEX-ZVZP-1326	0	0	Training	benign	12144	GTEx_Prostate				
+GTEX-ZY6K-1526	0	0	Testing	benign	10182	GTEx_Prostate				
+GTEX-ZYW4-2626	0	0	Training	benign	7236	GTEx_Prostate				
+GTEX-ZZ64-0926	0	0	Training	benign	4082	GTEx_Prostate				
+TCGA-2A-A8VL-01Z-00-DX1.2C2BD6EF-EC17-4117-AE89-A22B67AFB233	0	1	Validation	cancer	21136	PRAD				
+TCGA-2A-A8VO-01Z-00-DX1.3A69CC37-B066-4529-B1BE-AD155983AAA7	0	1	Training	cancer	28375	PRAD				
+TCGA-2A-A8VT-01Z-00-DX1.F2CD9AAB-7B40-46A4-832B-1279A8A77737	0	1	Training	cancer	18858	PRAD				
+TCGA-2A-A8VV-01Z-00-DX1.DD094519-863E-42EF-8B36-F52418265E3E	0	1	Training	cancer	12832	PRAD				
+TCGA-2A-A8VX-01Z-00-DX1.2A244F16-C24E-4CE9-8820-9E36B5441EC7	0	1	Training	cancer	12899	PRAD				
+TCGA-2A-A8W1-01Z-00-DX1.0CA35481-A243-4722-B3E5-4FB25EC9F6C0	0	1	Training	cancer	6176	PRAD				
+TCGA-2A-A8W3-01Z-00-DX1.CC00522F-8A47-4C63-B9CC-F215F9EAAFBA	0	1	Training	cancer	16947	PRAD				
+TCGA-2A-AAYF-01Z-00-DX1.D0ADEB9A-37A4-451C-B91C-4AB014A6857A	0	1	Training	cancer	21499	PRAD				
+TCGA-2A-AAYO-01Z-00-DX1.A5BB3437-956A-4A42-AC28-1217B8016970	0	1	Training	cancer	32354	PRAD				
+TCGA-2A-AAYU-01Z-00-DX1.F3FFE8F2-86B0-4552-A369-15DBB9C3B035	0	1	Testing	cancer	24298	PRAD				
+TCGA-4L-AA1F-01Z-00-DX1.D793A68B-6E98-477B-8C29-4347939C97CF	0	1	Training	cancer	5479	PRAD				
+TCGA-CH-5737-01Z-00-DX1.beeda9ae-cb8c-4534-8438-081302b482cf	0	1	Validation	cancer	3286	PRAD				
+TCGA-CH-5738-01Z-00-DX1.fcb841b3-9257-48a4-b175-26df4227b0ce	0	1	Training	cancer	3121	PRAD				
+TCGA-CH-5739-01Z-00-DX1.11b90c0d-e024-4aa2-8140-30f0140a1701	0	1	Training	cancer	1740	PRAD				
+TCGA-CH-5740-01Z-00-DX1.cf299b59-b69b-4ab3-b7ad-85eaca24e641	0	1	Training	cancer	5220	PRAD				
+TCGA-CH-5741-01Z-00-DX1.521619ea-bb1f-4bbf-8dff-1d69b6b45d08	0	1	Validation	cancer	3302	PRAD				
+TCGA-CH-5743-01Z-00-DX1.d775c0bd-8c32-45b1-a6d2-afd4e17ec649	0	1	Training	cancer	3523	PRAD				
+TCGA-CH-5744-01Z-00-DX1.ae8a6754-a41d-4227-b48c-0258d7bc500a	0	1	Training	cancer	2712	PRAD				
+TCGA-CH-5745-01Z-00-DX1.49835389-232e-4c7f-8550-1501b402d698	0	1	Training	cancer	2462	PRAD				
+TCGA-CH-5746-01Z-00-DX1.5d6bab11-b652-4730-80ee-7a0dc6bfc806	0	1	Validation	cancer	1970	PRAD				
+TCGA-CH-5748-01Z-00-DX1.032202f2-70c0-4115-99ff-1cecf4042e07	0	1	Training	cancer	5145	PRAD				
+TCGA-CH-5750-01Z-00-DX1.88db9d82-82c0-44b7-87b2-6e3bcdfb58ad	0	1	Training	cancer	11809	PRAD				
+TCGA-CH-5751-01Z-00-DX1.6bacc42c-0cc1-4210-80b4-14695e4c6ba2	0	1	Validation	cancer	1884	PRAD				
+TCGA-CH-5752-01Z-00-DX1.3a204644-6fa2-4bbd-a2b0-d40f13385dcf	0	1	Training	cancer	3644	PRAD				
+TCGA-CH-5753-01Z-00-DX1.c503402e-b8a1-471f-87fe-8aab40bec07a	0	1	Training	cancer	3824	PRAD				
+TCGA-CH-5754-01Z-00-DX1.4dae6511-baa2-4472-b625-a41c9c95dec8	0	1	Validation	cancer	2685	PRAD				
+TCGA-CH-5761-01Z-00-DX1.8a1146c7-cd4b-40fd-b609-cc2b80060d56	0	1	Training	cancer	1919	PRAD				
+TCGA-CH-5762-01Z-00-DX1.13c73407-5fdb-4109-91df-a224a0a6dce2	0	1	Training	cancer	4367	PRAD				
+TCGA-CH-5763-01Z-00-DX1.7d4eff47-8d99-41d4-87f0-163b2cb034bf	0	1	Training	cancer	5695	PRAD				
+TCGA-CH-5764-01Z-00-DX1.153078f9-e6c0-48f4-af0a-5a6eb83082e7	0	1	Training	cancer	2065	PRAD				
+TCGA-CH-5765-01Z-00-DX1.ee77679a-ef5a-4326-b72c-497532f60fb0	0	1	Testing	cancer	3448	PRAD				
+TCGA-CH-5766-01Z-00-DX1.ea679de9-2957-4958-a11a-6005b456bf87	0	1	Training	cancer	2798	PRAD				
+TCGA-CH-5767-01Z-00-DX1.5a8d8c09-2837-4981-9c43-defa67d2a3fc	0	1	Training	cancer	2982	PRAD				
+TCGA-CH-5768-01Z-00-DX1.4c6626ea-a1fb-4aca-8970-a40035025174	0	1	Validation	cancer	1830	PRAD				
+TCGA-CH-5769-01Z-00-DX1.cd4fbd94-7698-43e6-92e7-d6f52888de6a	0	1	Training	cancer	3597	PRAD				
+TCGA-EJ-5494-01Z-00-DX1.f466c17c-4671-45e0-aca9-0ceeec2c0280	0	1	Training	cancer	11961	PRAD				
+TCGA-EJ-5495-01Z-00-DX1.0db6207b-4cc6-463c-8b9e-6bd6f67b7b62	0	1	Training	cancer	8331	PRAD				
+TCGA-EJ-5496-01Z-00-DX1.bdc719db-96ae-42bb-b82f-9cf6e6f957d5	0	1	Training	cancer	10399	PRAD				
+TCGA-EJ-5497-01Z-00-DX1.59c034ce-0c62-4b41-bd14-5e50d1584ae0	0	1	Training	cancer	15464	PRAD				
+TCGA-EJ-5498-01Z-00-DX1.e3398f7f-d032-41b5-8736-485db658eba6	0	1	Testing	cancer	17152	PRAD				
+TCGA-EJ-5499-01Z-00-DX1.bda3d0ed-5295-40c2-b23f-d60caaa03643	0	1	Training	cancer	20587	PRAD				
+TCGA-EJ-5501-01Z-00-DX1.b948a611-e351-417f-8f32-bd139728ce64	0	1	Training	cancer	10487	PRAD				
+TCGA-EJ-5502-01Z-00-DX1.9caa4792-06a2-431d-bec3-8b17f41453fe	0	1	Validation	cancer	20396	PRAD				
+TCGA-EJ-5503-01Z-00-DX1.ba2ee0d2-915a-45bd-b492-ad5973d596bf	0	1	Training	cancer	10199	PRAD				
+TCGA-EJ-5504-01Z-00-DX1.38c7a032-886e-445a-ad0b-aa531918cc2e	0	1	Training	cancer	11246	PRAD				
+TCGA-EJ-5505-01Z-00-DX1.8e43f020-053f-47d9-842d-4d30a776ffd2	0	1	Training	cancer	11363	PRAD				
+TCGA-EJ-5506-01Z-00-DX1.9d0714eb-b01a-482e-b077-76f92b3a5e3f	0	1	Validation	cancer	10403	PRAD				
+TCGA-EJ-5507-01Z-00-DX1.6f3f7e05-a6f7-4450-a4bb-a4ee76859d17	0	1	Training	cancer	14121	PRAD				
+TCGA-EJ-5508-01Z-00-DX1.b5429be9-eadf-4042-8aad-37dc1a10c229	0	1	Training	cancer	12283	PRAD				
+TCGA-EJ-5509-01Z-00-DX1.d5ddb1aa-3fd9-468b-abfa-97b908695a30	0	1	Training	cancer	16295	PRAD				
+TCGA-EJ-5510-01Z-00-DX1.ab391b79-7b8f-4ad8-b5bd-c868effa75f8	0	1	Training	cancer	19041	PRAD				
+TCGA-EJ-5511-01Z-00-DX1.45a97ef9-90fb-400d-9bdb-ebe8776e228b	0	1	Training	cancer	8546	PRAD				
+TCGA-EJ-5512-01Z-00-DX1.6034a735-b58c-4a6d-886a-b0a153bedeee	0	1	Training	cancer	11338	PRAD				
+TCGA-EJ-5514-01Z-00-DX1.82b0677b-fb3c-45ec-82ca-d90000d8aaf2	0	1	Training	cancer	8163	PRAD				
+TCGA-EJ-5515-01Z-00-DX1.4cfd0e05-b10c-4193-a488-9277cd60f0ea	0	1	Training	cancer	18037	PRAD				
+TCGA-EJ-5516-01Z-00-DX1.50003728-b68b-4e22-96d8-8fce43a03274	0	1	Testing	cancer	10354	PRAD				
+TCGA-EJ-5517-01Z-00-DX1.7df66a54-404a-4b7d-a316-4ae6383c3afd	0	1	Validation	cancer	13890	PRAD				
+TCGA-EJ-5518-01Z-00-DX1.e7860e09-7490-4cda-be17-4c5116d1698a	0	1	Training	cancer	9267	PRAD				
+TCGA-EJ-5519-01Z-00-DX1.5450fb44-4da5-44e3-bba1-52b978163469	0	1	Training	cancer	15781	PRAD				
+TCGA-EJ-5521-01Z-00-DX1.f23207f7-5e45-499f-a4b0-0203b60b3569	0	1	Training	cancer	9144	PRAD				
+TCGA-EJ-5522-01Z-00-DX1.0358ea1e-8123-4c9a-885a-ac61722e3a69	0	1	Training	cancer	9794	PRAD				
+TCGA-EJ-5524-01Z-00-DX1.f831ad94-5d57-4401-9e0d-6c35489efcca	0	1	Training	cancer	13108	PRAD				
+TCGA-EJ-5525-01Z-00-DX1.7baf2b11-607e-4001-b5ac-6e33616dc969	0	1	Training	cancer	11803	PRAD				
+TCGA-EJ-5526-01Z-00-DX1.70486c91-c1cd-4478-8c90-b103dacda0ae	0	1	Training	cancer	17973	PRAD				
+TCGA-EJ-5527-01Z-00-DX1.238fcb19-9655-463e-ab50-b48b71e6970e	0	1	Training	cancer	9402	PRAD				
+TCGA-EJ-5530-01Z-00-DX1.4f83f733-4b4a-4ede-b0e9-9a782325a653	0	1	Training	cancer	10795	PRAD				
+TCGA-EJ-5531-01Z-00-DX1.c6ca0cde-3ebc-4de9-8a53-e666239deba3	0	1	Training	cancer	4344	PRAD				
+TCGA-EJ-5532-01Z-00-DX1.07548d1f-867f-4bca-a9f3-aaed043b8753	0	1	Training	cancer	15389	PRAD				
+TCGA-EJ-5542-01Z-00-DX1.84ef2f6d-29d7-4d36-96b4-14bd30742016	0	1	Training	cancer	15724	PRAD				
+TCGA-EJ-7115-01Z-00-DX1.c603df66-3411-44b4-9e54-32bacd57b426	0	1	Training	cancer	10397	PRAD				
+TCGA-EJ-7123-01Z-00-DX1.c61e236b-180e-4508-a41f-502130f3f777	0	1	Testing	cancer	6875	PRAD				
+TCGA-EJ-7314-01Z-00-DX1.d0eb7da6-3259-475f-b81c-146dca9b5613	0	1	Training	cancer	22767	PRAD				
+TCGA-EJ-7315-01Z-00-DX1.6e08c383-ca90-45ad-8a26-de89823c333f	0	1	Testing	cancer	18042	PRAD				
+TCGA-EJ-7317-01Z-00-DX1.c92df0c7-a1be-40ed-b33f-e8213cf5b11b	0	1	Testing	cancer	19236	PRAD				
+TCGA-EJ-7321-01Z-00-DX1.3c4d5cb6-647d-4f31-a462-423951dbec9a	0	1	Training	cancer	14270	PRAD				
+TCGA-EJ-7327-01Z-00-DX1.9a14d0f4-ea3c-4b70-9eec-ab399fb72565	0	1	Testing	cancer	18051	PRAD				
+TCGA-EJ-7328-01Z-00-DX1.577d603f-8bab-4fa5-801b-d7e999edca25	0	1	Testing	cancer	9977	PRAD				
+TCGA-EJ-7330-01Z-00-DX1.f30d5d3a-b67e-432c-90db-e17e739438ed	0	1	Testing	cancer	15660	PRAD				
+TCGA-EJ-7331-01Z-00-DX1.2b4966e3-3237-40d3-9391-b3c908eb43f4	0	1	Validation	cancer	14389	PRAD				
+TCGA-EJ-7782-01Z-00-DX1.ff736ebc-94c8-4ffd-b416-0830c4c11279	0	1	Testing	cancer	15083	PRAD				
+TCGA-EJ-7783-01Z-00-DX1.83158713-8e94-40b8-96e1-ae9e105e3804	0	1	Training	cancer	17757	PRAD				
+TCGA-EJ-7784-01Z-00-DX1.9accc8f4-1b74-4e0f-8197-47a043c56dc0	0	1	Training	cancer	16306	PRAD				
+TCGA-EJ-7785-01Z-00-DX1.11677112-6f8a-4c93-9c04-bd08288658e2	0	1	Testing	cancer	16405	PRAD				
+TCGA-EJ-7786-01Z-00-DX1.e11a699a-7646-4c16-bc3f-5ffe6078b556	0	1	Training	cancer	16413	PRAD				
+TCGA-EJ-7788-01Z-00-DX1.1a8a304e-5089-42f2-8275-07e5f20ebc67	0	1	Training	cancer	18270	PRAD				
+TCGA-EJ-7789-01Z-00-DX1.1fe607cd-e166-4c16-8fc0-74bcca9b5975	0	1	Training	cancer	13946	PRAD				
+TCGA-EJ-7791-01Z-00-DX1.32e325ff-30d5-4f07-a7b6-914a412cecf7	0	1	Training	cancer	15300	PRAD				
+TCGA-EJ-7792-01Z-00-DX1.62662b7e-2130-4535-9ec4-3a5c9ce8dea0	0	1	Training	cancer	15017	PRAD				
+TCGA-EJ-7793-01Z-00-DX1.9b4a589b-59d9-4abf-bfe9-165125656032	0	1	Training	cancer	14388	PRAD				
+TCGA-EJ-7794-01Z-00-DX1.6c647aa0-664d-46b5-98d5-049763627857	0	1	Training	cancer	12564	PRAD				
+TCGA-EJ-7797-01Z-00-DX1.589f2810-06b5-4e81-bb8a-da61b9381704	0	1	Testing	cancer	14098	PRAD				
+TCGA-EJ-A46B-01Z-00-DX1.16F1652C-010D-4CDA-A4D7-B32FF09F22B0	0	1	Training	cancer	21545	PRAD				
+TCGA-EJ-A46D-01Z-00-DX1.194EFBA6-C16F-42CD-99FD-27842B85504B	0	1	Training	cancer	7408	PRAD				
+TCGA-EJ-A46E-01Z-00-DX1.DBF5A5EC-DCD9-44E9-8303-9F61BEAE44D0	0	1	Testing	cancer	15707	PRAD				
+TCGA-EJ-A46F-01Z-00-DX1.83D9E6DF-80E7-401F-9089-6589BC9F2751	0	1	Training	cancer	5843	PRAD				
+TCGA-EJ-A46G-01Z-00-DX1.F6443830-54BB-44D8-91F2-D9EA52255650	0	1	Training	cancer	11932	PRAD				
+TCGA-EJ-A46H-01Z-00-DX1.0E60D106-3766-49A8-B1D8-9BB216F06B2B	0	1	Training	cancer	16198	PRAD				
+TCGA-EJ-A46I-01Z-00-DX1.AB750E29-1BB3-4FA2-88B8-C4CD71C0CD32	0	1	Training	cancer	12590	PRAD				
+TCGA-FC-7708-01Z-00-DX1.393b7c70-fb4e-42cd-8725-ebab83a9400e	0	1	Training	cancer	4991	PRAD				
+TCGA-FC-7961-01Z-00-DX1.9a513f3d-b401-4450-8486-ee04751da4e8	0	1	Training	cancer	4068	PRAD				
+TCGA-FC-A4JI-01Z-00-DX1.05793978-083B-4332-91D3-8843E5115808	0	1	Training	cancer	6546	PRAD				
+TCGA-FC-A5OB-01Z-00-DX1.0055A98C-140F-48D0-B4E8-F110BEF2C6BB	0	1	Validation	cancer	9323	PRAD				
+TCGA-FC-A66V-01Z-00-DX1.0F1FC5E0-5BF2-4F79-85EB-F0DDA773C3BA	0	1	Training	cancer	7327	PRAD				
+TCGA-FC-A6HD-01Z-00-DX1.C0F96A58-322B-439E-A304-02B2A730B96C	0	1	Training	cancer	3106	PRAD				
+TCGA-FC-A8O0-01Z-00-DX1.BBBC76A6-FA46-47EA-A727-71C99AD079FD	0	1	Training	cancer	14484	PRAD				
+TCGA-G9-6329-01Z-00-DX1.644ad1cf-baca-4b4c-ba0b-c4ecdd42750c	0	1	Training	cancer	18178	PRAD				
+TCGA-G9-6332-01Z-00-DX1.1f517e93-7c02-473e-bc89-a86ff72c4f77	0	1	Training	cancer	16381	PRAD				
+TCGA-G9-6333-01Z-00-DX1.930417fd-52d1-4993-938c-e0127300b0b1	0	1	Training	cancer	20219	PRAD				
+TCGA-G9-6336-01Z-00-DX1.ec538aa0-4ecf-412c-9a5f-4babd4201307	0	1	Training	cancer	26441	PRAD				
+TCGA-G9-6338-01Z-00-DX1.1c549ebe-d3be-4a86-96d8-f48a37210980	0	1	Training	cancer	33621	PRAD				
+TCGA-G9-6339-01Z-00-DX1.121F06DE-112E-4204-9F27-8493DF8FF750	0	1	Training	cancer	9316	PRAD				
+TCGA-G9-6342-01Z-00-DX1.5ea9bcc5-b2ce-4aef-a89d-c02eb3fd8910	0	1	Training	cancer	19158	PRAD				
+TCGA-G9-6343-01Z-00-DX1.e5756f91-d1a7-4cb4-8140-e93bb92bf194	0	1	Training	cancer	9755	PRAD				
+TCGA-G9-6347-01Z-00-DX1.583E2C3F-464D-40D4-83CC-D7B9F3F9B3C0	0	1	Testing	cancer	23053	PRAD				
+TCGA-G9-6348-01Z-00-DX1.4c009944-287c-4025-b47c-75404e927d78	0	1	Training	cancer	18167	PRAD				
+TCGA-G9-6351-01Z-00-DX1.53bfb95a-6a60-49dc-80e3-6ea0f4dc9d8d	0	1	Training	cancer	12619	PRAD				
+TCGA-G9-6353-01Z-00-DX1.4eb1f19f-67b8-47dc-a4da-b781441e9281	0	1	Testing	cancer	20414	PRAD				
+TCGA-G9-6354-01Z-00-DX1.CE5E817C-B5AC-4D81-B610-C608FA32D1AB	0	1	Testing	cancer	20368	PRAD				
+TCGA-G9-6356-01Z-00-DX1.e9631d5e-7454-4dab-b3f8-f157f0ed3715	0	1	Training	cancer	19451	PRAD				
+TCGA-G9-6361-01Z-00-DX1.41814e1f-71af-4e91-b5ba-6703c112bbe8	0	1	Training	cancer	23508	PRAD				
+TCGA-G9-6362-01Z-00-DX1.01f380d7-a7cc-4a0f-a003-a087858701af	0	1	Training	cancer	27099	PRAD				
+TCGA-G9-6363-01Z-00-DX1.390dc5bd-9d79-459c-8251-548c8f30cff0	0	1	Training	cancer	18430	PRAD				
+TCGA-G9-6364-01Z-00-DX1.caf8af7b-eef3-4c8f-a05d-1679cb02aca5	0	1	Training	cancer	18121	PRAD				
+TCGA-G9-6365-01Z-00-DX1.58e1ed37-d7bb-4f41-b5a1-ad92af2b0ac8	0	1	Training	cancer	23705	PRAD				
+TCGA-G9-6366-01Z-00-DX1.4e68a4f0-ff9b-49da-ba2d-97235f61dfac	0	1	Training	cancer	16300	PRAD				
+TCGA-G9-6367-01Z-00-DX1.0f5d51fc-42f6-41ee-9419-b547df5e7f8e	0	1	Training	cancer	21390	PRAD				
+TCGA-G9-6369-01Z-00-DX1.9d3f2ef1-edab-4a51-b964-cfd90e6c7c8f	0	1	Validation	cancer	18237	PRAD				
+TCGA-G9-6370-01Z-00-DX1.6350a132-43b7-4b2e-9c83-23e7f00b60ff	0	1	Training	cancer	19656	PRAD				
+TCGA-G9-6371-01Z-00-DX1.0c8cc8d4-bb9e-4ade-aaa9-22c451fb363b	0	1	Training	cancer	28340	PRAD				
+TCGA-G9-6373-01Z-00-DX1.cb1899c3-2157-49ee-ac4f-8092d02b5f2f	0	1	Training	cancer	11042	PRAD				
+TCGA-G9-6377-01Z-00-DX1.e446e088-404c-4ae7-b2b2-b81057c0c454	0	1	Training	cancer	10877	PRAD				
+TCGA-G9-6378-01Z-00-DX1.c06b70ec-64ee-4db0-8682-72c1cc0e97bc	0	1	Training	cancer	30090	PRAD				
+TCGA-G9-6379-01Z-00-DX1.7EE265D9-72A6-4019-924E-D88C865F66CA	0	1	Validation	cancer	13562	PRAD				
+TCGA-G9-6384-01Z-00-DX1.5f44fa1f-bedb-45b7-829d-c60731e4d236	0	1	Training	cancer	17844	PRAD				
+TCGA-G9-6385-01Z-00-DX1.e75b4a90-f29f-4e80-a0a6-f2fb80d0e2d8	0	1	Training	cancer	22903	PRAD				
+TCGA-G9-6494-01Z-00-DX1.023d173a-85dc-4814-9c1e-449f491eb444	0	1	Training	cancer	22096	PRAD				
+TCGA-G9-6496-01Z-00-DX1.c883d773-50ce-4fa7-a96c-1faf0500da28	0	1	Training	cancer	12110	PRAD				
+TCGA-G9-6498-01Z-00-DX1.B89E5C96-DEB5-4ABE-9378-99E5869899A7	0	1	Testing	cancer	15328	PRAD				
+TCGA-G9-6499-01Z-00-DX1.4d60a36f-fccc-44b5-b8df-360fbc704c23	0	1	Training	cancer	25032	PRAD				
+TCGA-G9-7509-01Z-00-DX1.D75B78D5-F5B9-4684-9FE0-C7279122D66F	0	1	Training	cancer	6346	PRAD				
+TCGA-G9-7510-01Z-00-DX1.1f670df9-1bc4-40bd-8a5f-3a14cd0d794b	0	1	Training	cancer	10059	PRAD				
+TCGA-G9-7519-01Z-00-DX1.1858532a-d4db-4ee7-95d3-8d733694a275	0	1	Training	cancer	12701	PRAD				
+TCGA-G9-7521-01Z-00-DX1.6b2a4c47-db98-44fe-b5f8-c96ec398f37a	0	1	Training	cancer	10738	PRAD				
+TCGA-G9-7522-01Z-00-DX1.103e1fde-1559-4095-95b9-020a2459193b	0	1	Training	cancer	10318	PRAD				
+TCGA-G9-7523-01Z-00-DX1.2551f5e7-9fac-422f-b83a-2ecfd0e4e244	0	1	Training	cancer	7434	PRAD				
+TCGA-G9-7525-01Z-00-DX1.076ebb72-f9f0-4b5b-88c7-21493d39f333	0	1	Training	cancer	18734	PRAD				
+TCGA-G9-A9S0-01Z-00-DX1.790729D2-1AF4-4ACF-A470-A9ADC786298E	0	1	Training	cancer	17647	PRAD				
+TCGA-G9-A9S4-01Z-00-DX1.847AD7EA-278E-4E78-9465-1CA8229017AA	0	1	Training	cancer	17163	PRAD				
+TCGA-G9-A9S7-01Z-00-DX1.E46D2A59-1B23-4841-B327-C9AAE176AD2D	0	1	Testing	cancer	11485	PRAD				
+TCGA-H9-7775-01Z-00-DX1.ce2fb4f9-7a84-467c-8326-2c6605f3a1e9	0	1	Training	cancer	1843	PRAD				
+TCGA-H9-A6BX-01Z-00-DX1.B73DC319-AE9E-4B6E-8540-8A870B0246D2	0	1	Training	cancer	4344	PRAD				
+TCGA-H9-A6BY-01Z-00-DX1.304BEB19-3F0A-4676-B077-A4650F5C84A5	0	1	Training	cancer	1939	PRAD				
+TCGA-HC-7075-01Z-00-DX1.38ecaf2d-62ed-4d1c-8e88-0e757cffe77c	0	1	Training	cancer	1556	PRAD				
+TCGA-HC-7077-01Z-00-DX1.18652ead-c43f-41bd-aefd-5364bc4d236e	0	1	Training	cancer	1243	PRAD				
+TCGA-HC-7078-01Z-00-DX1.12d9739d-337d-4e6f-b971-033635dfd07a	0	1	Training	cancer	529	PRAD				
+TCGA-HC-7079-01Z-00-DX1.5fb22f2a-ee91-4a0d-a696-a72ebb3414b1	0	1	Training	cancer	1807	PRAD				
+TCGA-HC-7080-01Z-00-DX1.c979be6a-e7c9-4840-8555-6f34499dd2bf	0	1	Training	cancer	486	PRAD				
+TCGA-HC-7081-01Z-00-DX1.d4118273-e95d-41ed-9154-188ef3e005a4	0	1	Testing	cancer	2004	PRAD				
+TCGA-HC-7209-01Z-00-DX1.ccf1d3c8-0351-4b7e-8539-0817ce3b8364	0	1	Training	cancer	1122	PRAD				
+TCGA-HC-7210-01Z-00-DX1.07b41e7b-3097-4a56-a8db-249b9fb0553b	0	1	Training	cancer	2075	PRAD				
+TCGA-HC-7211-01Z-00-DX1.59ee78f9-0af3-4b3b-be43-128a59174f21	0	1	Training	cancer	3743	PRAD				
+TCGA-HC-7212-01Z-00-DX1.2c63a191-9ada-4744-abe9-4c2f7124a42e	0	1	Training	cancer	2623	PRAD				
+TCGA-HC-7213-01Z-00-DX1.5b03a3f2-ae77-4906-81b6-e9a5c0c5ed16	0	1	Training	cancer	2876	PRAD				
+TCGA-HC-7230-01Z-00-DX1.da088457-3abd-4943-92e5-4b74d72010f1	0	1	Training	cancer	2932	PRAD				
+TCGA-HC-7231-01Z-00-DX1.0850ecf9-5d71-48b3-b147-716bd792e862	0	1	Training	cancer	729	PRAD				
+TCGA-HC-7232-01Z-00-DX1.a10b0b32-36bf-406c-bb86-fd9a8c309451	0	1	Testing	cancer	4080	PRAD				
+TCGA-HC-7233-01Z-00-DX1.f27b1b5d-4a74-4fa9-95b3-451e478d2691	0	1	Training	cancer	1235	PRAD				
+TCGA-HC-7736-01Z-00-DX1.8a162ae4-c046-43e9-b391-78efec7ab053	0	1	Training	cancer	4223	PRAD				
+TCGA-HC-7737-01Z-00-DX1.44947b83-a5b8-43f7-b0a4-0a63f1d42844	0	1	Training	cancer	622	PRAD				
+TCGA-HC-7738-01Z-00-DX1.CB18FC7E-9960-4639-9D95-B1EA15D1E8E1	0	1	Training	cancer	23735	PRAD				
+TCGA-HC-7740-01Z-00-DX1.e0d2817f-fe41-4d04-a164-68f601a4e82e	0	1	Training	cancer	4402	PRAD				
+TCGA-HC-7741-01Z-00-DX1.77D97B8B-ECAB-4BB3-97F3-67BFE05E7F54	0	1	Training	cancer	3443	PRAD				
+TCGA-HC-7742-01Z-00-DX1.59cf7b97-16a4-4c83-b4e0-6ee292326500	0	1	Training	cancer	1485	PRAD				
+TCGA-HC-7744-01Z-00-DX1.0e34f0c8-9f3d-41e9-a9bb-7b6596b75398	0	1	Validation	cancer	3923	PRAD				
+TCGA-HC-7745-01Z-00-DX1.50e87666-fdf5-4a68-a679-6fb3c770513e	0	1	Training	cancer	2332	PRAD				
+TCGA-HC-7747-01Z-00-DX1.1fd2554f-29b9-4a9e-9fe1-93a1bc29f319	0	1	Training	cancer	3595	PRAD				
+TCGA-HC-7748-01Z-00-DX1.6a3e2e09-65ba-48e1-b400-dfcf0bd61dc2	0	1	Training	cancer	4257	PRAD				
+TCGA-HC-7749-01Z-00-DX1.2dbf5d61-954d-406e-9cc3-f1590268597f	0	1	Training	cancer	1401	PRAD				
+TCGA-HC-7750-01Z-00-DX1.a1457c89-5f31-4863-99e4-5675dfb9fef1	0	1	Training	cancer	2049	PRAD				
+TCGA-HC-7752-01Z-00-DX1.8e7786c2-a393-47d3-8f22-36b283abdb3a	0	1	Training	cancer	1866	PRAD				
+TCGA-HC-7817-01Z-00-DX1.25a3a0e7-e971-4dc6-a759-2b18c0844536	0	1	Training	cancer	1200	PRAD				
+TCGA-HC-7818-01Z-00-DX1.06895343-4b63-40b2-afbb-b31b262a4165	0	1	Training	cancer	4644	PRAD				
+TCGA-HC-7819-01Z-00-DX1.9208cfe7-825f-4535-959c-ca470b61b562	0	1	Training	cancer	1872	PRAD				
+TCGA-HC-7820-01Z-00-DX1.B2F770A7-BF49-4B7C-97AD-7078511DC8F9	0	1	Training	cancer	23049	PRAD				
+TCGA-HC-7821-01Z-00-DX1.85c082ca-1159-4cd1-b003-fed32f2ddf9e	0	1	Training	cancer	4198	PRAD				
+TCGA-HC-8212-01Z-00-DX1.d63209dd-5d1b-4362-aa86-f676123bc22a	0	1	Validation	cancer	2030	PRAD				
+TCGA-HC-8213-01Z-00-DX1.30F3004A-B2F4-42E6-A887-8C219617778E	0	1	Training	cancer	3389	PRAD				
+TCGA-HC-8216-01Z-00-DX1.3629EA7F-6A2F-45FE-9B51-C27847BA43F8	0	1	Training	cancer	1278	PRAD				
+TCGA-HC-8256-01Z-00-DX1.24CBDB5B-F10C-4C5D-9AC3-6AB19A374C43	0	1	Training	cancer	7187	PRAD				
+TCGA-HC-8257-01Z-00-DX1.f11b1c83-b2d6-4e96-af6f-672bcf6719f4	0	1	Training	cancer	1024	PRAD				
+TCGA-HC-8258-01Z-00-DX1.ac8865dd-1687-4afa-b536-c81d861c0837	0	1	Training	cancer	2891	PRAD				
+TCGA-HC-8259-01Z-00-DX1.7f204bee-4100-4927-a36f-6acb2667d29f	0	1	Training	cancer	1475	PRAD				
+TCGA-HC-8260-01Z-00-DX1.b12ffab8-be66-4fb2-98f9-2d78e7b4a09e	0	1	Testing	cancer	1113	PRAD				
+TCGA-HC-8261-01Z-00-DX1.231568ea-f873-4f62-85d2-f93ab91a8c0f	0	1	Training	cancer	4649	PRAD				
+TCGA-HC-8262-01Z-00-DX1.bbe104bc-1d6f-4c3d-80dc-99aef05dc9c4	0	1	Training	cancer	1374	PRAD				
+TCGA-HC-8264-01Z-00-DX1.0992961B-454E-40C4-9571-5B2D9FE8B3DF	0	1	Training	cancer	2023	PRAD				
+TCGA-HC-8265-01Z-00-DX1.f0d35c7c-697c-4589-8783-ba258ed0155d	0	1	Validation	cancer	1104	PRAD				
+TCGA-HC-8266-01Z-00-DX1.e266de83-ea1d-41bb-a466-74aab0748eeb	0	1	Training	cancer	653	PRAD				
+TCGA-HC-A48F-01Z-00-DX1.F19F2A8B-7493-420D-8B40-D2C78F6E6184	0	1	Training	cancer	2128	PRAD				
+TCGA-HC-A4ZV-01Z-00-DX1.74103CE2-AD31-4DAE-A812-47568B9BD19E	0	1	Training	cancer	1011	PRAD				
+TCGA-HC-A631-01Z-00-DX1.9771F112-D955-4F5A-819A-3AE84DF712C2	0	1	Training	cancer	11553	PRAD				
+TCGA-HC-A632-01Z-00-DX1.4F297280-B867-4109-822F-CD0DD4A699EE	0	1	Training	cancer	1843	PRAD				
+TCGA-HC-A6AL-01Z-00-DX1.5FFF97EC-B884-4EEE-A0BE-0EDCD389B5C1	0	1	Training	cancer	2589	PRAD				
+TCGA-HC-A6AN-01Z-00-DX1.542ADC3A-F070-4D11-AD07-2D2B429A5F1A	0	1	Training	cancer	10290	PRAD				
+TCGA-HC-A6AO-01Z-00-DX1.826FFDEE-62D9-4946-906B-97166208019E	0	1	Training	cancer	1449	PRAD				
+TCGA-HC-A6AP-01Z-00-DX1.1E2C19B4-6757-488D-AFB4-71AE5FD6EC11	0	1	Training	cancer	4915	PRAD				
+TCGA-HC-A6AQ-01Z-00-DX1.23957370-CCE3-49C2-AE21-4591DCE47E86	0	1	Training	cancer	1314	PRAD				
+TCGA-HC-A6AS-01Z-00-DX1.1E5AB965-7B24-4C19-BFEA-91FF7D08DD1D	0	1	Training	cancer	1167	PRAD				
+TCGA-HC-A6HX-01Z-00-DX1.7122F7F6-971E-4608-A0EE-0190D5F74216	0	1	Training	cancer	753	PRAD				
+TCGA-HC-A6HY-01Z-00-DX1.9753A5EC-6068-4502-ACBB-4C6F1EA77AF9	0	1	Training	cancer	354	PRAD				
+TCGA-HC-A76W-01Z-00-DX1.A39A1BAD-9D0E-4818-8EFC-1ED5C4891E29	0	1	Training	cancer	1918	PRAD				
+TCGA-HC-A76X-01Z-00-DX1.DBB52520-F96D-45AD-9228-BA81B7553824	0	1	Testing	cancer	1751	PRAD				
+TCGA-HC-A8CY-01Z-00-DX1.64E9E7AD-78C0-470E-9882-5E40E97E66CA	0	1	Training	cancer	3420	PRAD				
+TCGA-HC-A8D0-01Z-00-DX1.C43B30C6-AC63-4A85-B259-1103621AFBEE	0	1	Training	cancer	4311	PRAD				
+TCGA-HC-A8D1-01Z-00-DX1.8217FC07-A7A1-4C84-B5CF-9468AD18F912	0	1	Training	cancer	949	PRAD				
+TCGA-HC-A9TE-01Z-00-DX1.E8C2DC19-216F-49C0-A52B-BBB70678D0B8	0	1	Training	cancer	1061	PRAD				
+TCGA-HC-A9TH-01Z-00-DX1.13526861-B926-4CF5-9E99-D4A8FFFBBE7C	0	1	Training	cancer	2261	PRAD				
+TCGA-HI-7168-01Z-00-DX1.e4aabefc-b633-4f54-ae92-a839f2d80158	0	1	Training	cancer	4040	PRAD				
+TCGA-HI-7169-01Z-00-DX1.ac873262-34a1-4a47-8178-6a2a279c02e5	0	1	Training	cancer	3017	PRAD				
+TCGA-HI-7170-01Z-00-DX1.a823f5e3-3285-4fa5-846e-aaa0d0ac0698	0	1	Training	cancer	3008	PRAD				
+TCGA-HI-7171-01Z-00-DX1.cf7787d4-b3bd-4a3d-b036-f3ed9adc3606	0	1	Validation	cancer	4519	PRAD				
+TCGA-J4-8198-01Z-00-DX1.0ABA1AEA-1DDA-4E5B-8F34-F63CCA2CA543	0	1	Training	cancer	19130	PRAD				
+TCGA-J4-8200-01Z-00-DX1.98361F8B-4808-44ED-900A-0871819785FF	0	1	Training	cancer	20160	PRAD				
+TCGA-J4-A67K-01Z-00-DX1.96803F13-A6D1-4607-A7B9-772BC9A3A831	0	1	Training	cancer	25886	PRAD				
+TCGA-J4-A67L-01Z-00-DX1.4B2B89CD-B390-488F-AE3F-9E81E6D860AD	0	1	Training	cancer	46351	PRAD				
+TCGA-J4-A67M-01Z-00-DX1.6C01EE22-ECE8-4FF3-8031-ADF0B6E1F5F1	0	1	Training	cancer	17389	PRAD				
+TCGA-J4-A67N-01Z-00-DX1.3253614F-8B3D-4337-96C5-BF842DCAA35C	0	1	Training	cancer	23067	PRAD				
+TCGA-J4-A67O-01Z-00-DX1.C1E6799B-4351-485E-A7DC-236C01D1B241	0	1	Training	cancer	27293	PRAD				
+TCGA-J4-A67Q-01Z-00-DX1.B5CD0AFF-2F1F-49CC-AB0E-A2972638D6DD	0	1	Training	cancer	22640	PRAD				
+TCGA-J4-A67R-01Z-00-DX1.833DA729-D98E-44F8-A437-1B5BF52071BD	0	1	Validation	cancer	36394	PRAD				
+TCGA-J4-A67S-01Z-00-DX1.69EA4B02-5CCA-4387-ABCD-73D5271FF2B8	0	1	Training	cancer	27509	PRAD				
+TCGA-J4-A67T-01Z-00-DX1.CF24F5B1-8583-4DEB-BDE8-45786116488E	0	1	Validation	cancer	15272	PRAD				
+TCGA-J4-A6G1-01Z-00-DX1.CB849D80-60EA-407B-87AB-B3161ABC0A6F	0	1	Training	cancer	19382	PRAD				
+TCGA-J4-A6G3-01Z-00-DX1.BDCBE64A-B59F-4735-B9B4-84BAF9CB1D23	0	1	Training	cancer	25500	PRAD				
+TCGA-J4-A6M7-01Z-00-DX1.0B8011EA-86D2-4439-B8AA-C6EC3D5985A0	0	1	Training	cancer	11395	PRAD				
+TCGA-J4-A83I-01Z-00-DX1.B13C3BFE-917C-4CF0-B9B7-E1306744AB81	0	1	Training	cancer	21049	PRAD				
+TCGA-J4-A83J-01Z-00-DX1.3EDC68D9-8B20-469A-BB2A-FFF62B1DFFE1	0	1	Training	cancer	21725	PRAD				
+TCGA-J4-A83K-01Z-00-DX1.7A8B686F-E4E3-48DF-8761-9B3923D38463	0	1	Testing	cancer	10636	PRAD				
+TCGA-J4-A83L-01Z-00-DX1.A9CB32A5-187C-4DC4-BAF5-84F57309DEE1	0	1	Testing	cancer	16778	PRAD				
+TCGA-J4-A83M-01Z-00-DX1.EB350313-C46E-4B5E-9974-A4C2241E0DE0	0	1	Training	cancer	11317	PRAD				
+TCGA-J4-A83N-01Z-00-DX1.65D44347-8852-4394-A3B1-63C66D63C142	0	1	Training	cancer	23263	PRAD				
+TCGA-J4-AATV-01Z-00-DX1.E8DBF2C1-A1C5-4C7A-B91C-174B40EF129F	0	1	Training	cancer	18137	PRAD				
+TCGA-J4-AATZ-01Z-00-DX1.E9BDB060-C38C-4315-B1CE-FB23FA2DEE8D	0	1	Training	cancer	13471	PRAD				
+TCGA-J4-AAU2-01Z-00-DX1.856D1A98-E6A7-499C-9645-E598523C10CB	0	1	Training	cancer	17004	PRAD				
+TCGA-KK-A59V-01Z-00-DX1.181D78A7-2B0C-46BC-AF12-C0F77C2442EC	0	1	Training	cancer	15335	PRAD				
+TCGA-KK-A59X-01Z-00-DX1.8F30C2E2-BBA2-4857-B020-E548C4D7C359	0	1	Testing	cancer	19504	PRAD				
+TCGA-KK-A59Y-01Z-00-DX1.0DB9AF4D-4879-4295-A321-CBEE0FE6B2A0	0	1	Training	cancer	13335	PRAD				
+TCGA-KK-A59Z-01Z-00-DX1.83C16C66-CA61-4E86-8CFE-D2A24CEFE69C	0	1	Training	cancer	14683	PRAD				
+TCGA-KK-A5A1-01Z-00-DX1.E2FB5324-5471-424D-95DB-AFB8736D237C	0	1	Training	cancer	14490	PRAD				
+TCGA-KK-A6DY-01Z-00-DX1.A58E02B6-F093-43EE-B06C-975C4171E8A1	0	1	Training	cancer	23193	PRAD				
+TCGA-KK-A6E0-01Z-00-DX1.F69CA949-C533-4D94-AB14-C70E2EA3B58B	0	1	Training	cancer	14422	PRAD				
+TCGA-KK-A6E1-01Z-00-DX1.83E2D047-9152-4CD5-A5C2-EC6606F2D4EF	0	1	Training	cancer	25948	PRAD				
+TCGA-KK-A6E2-01Z-00-DX1.6FD46FC9-EE08-41C0-A11E-B4AEF7AA4B38	0	1	Training	cancer	23892	PRAD				
+TCGA-KK-A6E3-01Z-00-DX1.8BF041AA-098A-46A1-B25F-E5FAE56DEA0E	0	1	Training	cancer	22716	PRAD				
+TCGA-KK-A6E4-01Z-00-DX1.8A9FDF9E-02B8-403B-BF39-13BBB1357CFF	0	1	Training	cancer	18536	PRAD				
+TCGA-KK-A6E5-01Z-00-DX1.964904F1-91C5-4A3E-952D-EB8B78138389	0	1	Training	cancer	17873	PRAD				
+TCGA-KK-A6E6-01Z-00-DX1.6A3018FB-D1B1-44E8-A846-29F6EE572747	0	1	Training	cancer	15683	PRAD				
+TCGA-KK-A6E7-01Z-00-DX1.00AF21EA-5532-4BE7-8269-18027B019865	0	1	Training	cancer	15968	PRAD				
+TCGA-KK-A6E8-01Z-00-DX1.5A8673FF-44A5-4383-86E8-A830205C99C7	0	1	Training	cancer	23939	PRAD				
+TCGA-KK-A7AP-01Z-00-DX1.0776D25A-0E19-4268-8165-791CB95AD714	0	1	Training	cancer	21971	PRAD				
+TCGA-KK-A7AQ-01Z-00-DX1.D9E1F380-3695-43A8-B3EA-FC0B391C34C8	0	1	Training	cancer	20422	PRAD				
+TCGA-KK-A7AU-01Z-00-DX1.5DA62B04-B06C-4EBB-9512-F96D3A83D549	0	1	Validation	cancer	15146	PRAD				
+TCGA-KK-A7AV-01Z-00-DX1.3913353D-9E72-4A3F-A627-08279D906C69	0	1	Training	cancer	10542	PRAD				
+TCGA-KK-A7AW-01Z-00-DX1.F8A3E0D5-AC32-4C57-8AE2-5B98790544E7	0	1	Training	cancer	15163	PRAD				
+TCGA-KK-A7AY-01Z-00-DX1.8CDAC82D-76E0-4D0E-905F-9332D3C3036F	0	1	Training	cancer	24560	PRAD				
+TCGA-KK-A7AZ-01Z-00-DX1.88A60F6F-7BB9-40AC-B5FE-0BCE88B30ADA	0	1	Training	cancer	22993	PRAD				
+TCGA-KK-A7B0-01Z-00-DX1.566B8D1A-F56A-4020-8A3F-266885FAFA64	0	1	Training	cancer	14522	PRAD				
+TCGA-KK-A7B1-01Z-00-DX1.18931C6F-1F93-49CF-BF9D-3C913B0609B7	0	1	Training	cancer	17584	PRAD				
+TCGA-KK-A7B2-01Z-00-DX1.3E779031-6FE4-4BD0-838C-D9ED49E1B9A7	0	1	Training	cancer	13580	PRAD				
+TCGA-KK-A7B3-01Z-00-DX1.2525F4D7-C3A5-4469-9D5E-F33532A3BA21	0	1	Training	cancer	16678	PRAD				
+TCGA-KK-A7B4-01Z-00-DX1.DAC07B4A-C8C5-4DFE-963A-502FB264E205	0	1	Training	cancer	17991	PRAD				
+TCGA-KK-A8I4-01Z-00-DX1.5331B969-783B-4549-B187-C267497C5BBD	0	1	Training	cancer	27527	PRAD				
+TCGA-KK-A8I5-01Z-00-DX1.CA6219A0-650D-4281-B693-B96444A62C24	0	1	Training	cancer	21450	PRAD				
+TCGA-KK-A8I6-01Z-00-DX1.C81CEF74-FDE6-4D01-BA09-AEF6F9C6A3D7	0	1	Training	cancer	15252	PRAD				
+TCGA-KK-A8I7-01Z-00-DX1.18EFAFFF-7E7C-4072-8137-7D04FB687B4A	0	1	Training	cancer	14188	PRAD				
+TCGA-KK-A8I8-01Z-00-DX1.9C138C77-7DD7-4EE0-A34C-D4B629E18087	0	1	Validation	cancer	10844	PRAD				
+TCGA-KK-A8I9-01Z-00-DX1.8DD81B98-3C5B-4F54-A1E9-0966E12205E3	0	1	Training	cancer	13646	PRAD				
+TCGA-KK-A8IA-01Z-00-DX1.4396AFCE-0AE2-4066-BB73-1503173FC563	0	1	Validation	cancer	21650	PRAD				
+TCGA-KK-A8IB-01Z-00-DX1.84831EF3-B283-4152-9A81-426E3099882D	0	1	Validation	cancer	17920	PRAD				
+TCGA-KK-A8IC-01Z-00-DX1.4C740858-8802-4724-8B9A-78B246EC0B71	0	1	Training	cancer	23740	PRAD				
+TCGA-KK-A8ID-01Z-00-DX1.66002C96-1473-4F59-AA01-5540664866D2	0	1	Training	cancer	23685	PRAD				
+TCGA-KK-A8IF-01Z-00-DX1.D89CE36A-8166-4CA5-82DE-A937ABBF14D0	0	1	Training	cancer	13734	PRAD				
+TCGA-KK-A8IG-01Z-00-DX1.57499D3B-8589-4A1A-A295-A17B48704A54	0	1	Training	cancer	11151	PRAD				
+TCGA-KK-A8IH-01Z-00-DX1.16CFDCF5-205F-4A46-9CBD-C2CE14B1EA61	0	1	Training	cancer	21942	PRAD				
+TCGA-KK-A8II-01Z-00-DX1.2AF0AC96-1017-42CE-9BC6-D9EAED43C0BD	0	1	Validation	cancer	24174	PRAD				
+TCGA-KK-A8IJ-01Z-00-DX1.84EA7BE5-2707-4DDC-965F-1D65A0BCD280	0	1	Testing	cancer	13873	PRAD				
+TCGA-KK-A8IK-01Z-00-DX1.FB5F2457-F503-4A0F-8911-C87F2251333C	0	1	Validation	cancer	20621	PRAD				
+TCGA-KK-A8IL-01Z-00-DX1.C91F74AC-39D4-44BB-A48B-F4AACA135007	0	1	Validation	cancer	14856	PRAD				
+TCGA-KK-A8IM-01Z-00-DX1.23C9F940-22F0-4AD3-8364-799278B7A83F	0	1	Training	cancer	18228	PRAD				
+TCGA-M7-A71Y-01Z-00-DX1.0B405CF4-492A-4778-ABBA-6C9F8A346E51	0	1	Training	cancer	6684	PRAD				
+TCGA-M7-A71Z-01Z-00-DX1.6BF9FC04-5E86-4D4E-B5E1-AA41C2B38FB5	0	1	Validation	cancer	8723	PRAD				
+TCGA-M7-A720-01Z-00-DX1.5680EDA8-FA91-4077-AB68-3D81986D99E3	0	1	Training	cancer	6324	PRAD				
+TCGA-M7-A721-01Z-00-DX1.DB6F590D-95C4-4FA1-8476-944D21EEB65D	0	1	Training	cancer	8452	PRAD				
+TCGA-M7-A722-01Z-00-DX1.92921857-7A4A-4BE7-BF3E-8805C6397713	0	1	Training	cancer	8074	PRAD				
+TCGA-M7-A723-01Z-00-DX1.D1CDCC7C-F5AB-4FB7-A889-F8AFFC071EF3	0	1	Validation	cancer	16088	PRAD				
+TCGA-M7-A724-01Z-00-DX1.9A09FA7A-21B8-4F04-BA5D-CA6D81334B0C	0	1	Training	cancer	5943	PRAD				
+TCGA-M7-A725-01Z-00-DX1.39C22396-977C-466A-A79B-5B0C26362141	0	1	Testing	cancer	4218	PRAD				
+TCGA-MG-AAMC-01Z-00-DX1.B54878B6-DB3B-48C9-B640-B2CB1CD2E213	0	1	Training	cancer	13745	PRAD				
+TCGA-MG-AAMC-01Z-00-DX2.9DFE44B1-A918-41E9-BE64-A1A965B61CBD	0	1	Testing	cancer	9281	PRAD				
+TCGA-QU-A6IL-01Z-00-DX1.675EB89C-5DBA-4C92-9330-2C1715633964	0	1	Training	cancer	23948	PRAD				
+TCGA-QU-A6IM-01Z-00-DX1.7E4CB20E-481F-44F8-854B-AA87D58118B0	0	1	Training	cancer	18246	PRAD				
+TCGA-QU-A6IN-01Z-00-DX1.B6E9CA11-BDB2-4F7F-B900-DFE8A4531138	0	1	Training	cancer	16430	PRAD				
+TCGA-QU-A6IO-01Z-00-DX1.9D16B516-872C-4916-A683-7A7C0CCC5176	0	1	Training	cancer	13673	PRAD				
+TCGA-QU-A6IP-01Z-00-DX1.F5BA8BA6-2D9B-4765-A3AC-DB9718FA1F5F	0	1	Training	cancer	14606	PRAD				
+TCGA-SU-A7E7-01Z-00-DX1.1C4CB02E-100C-4A40-8C98-55F21C6CEE30	0	1	Testing	cancer	3806	PRAD				
+TCGA-TK-A8OK-01Z-00-DX1.84B8868B-A4BE-4DA6-9466-AE016DADC7C3	0	1	Training	cancer	24037	PRAD				
+TCGA-TP-A8TT-01Z-00-DX1.652EA809-D931-46EE-80C9-0551C16DF822	0	1	Training	cancer	15467	PRAD				
+TCGA-TP-A8TV-01Z-00-DX1.16CEB4D6-1E14-4211-A9E8-D94EA0FBC2EE	0	1	Training	cancer	9804	PRAD				
+TCGA-V1-A8MF-01Z-00-DX1.1216504B-8729-458D-A976-3C33DC34423E	0	1	Training	cancer	10310	PRAD				
+TCGA-V1-A8MG-01Z-00-DX1.E141371C-B88D-4EE9-B65E-9C9DEC4EAA70	0	1	Training	cancer	9045	PRAD				
+TCGA-V1-A8MJ-01Z-00-DX1.D93AA527-A186-4A95-AE06-463C819EC894	0	1	Training	cancer	11142	PRAD				
+TCGA-V1-A8MK-01Z-00-DX1.54C1630D-42EC-4DD5-9FBF-C82CAAC679B5	0	1	Training	cancer	23429	PRAD				
+TCGA-V1-A8ML-01Z-00-DX1.BEE27AFB-3331-464F-BB9D-69C1AE1865CA	0	1	Testing	cancer	8500	PRAD				
+TCGA-V1-A8MM-01Z-00-DX1.F76F9585-0443-4523-AE34-9BB87508518A	0	1	Training	cancer	17152	PRAD				
+TCGA-V1-A8MU-01Z-00-DX1.2C9CED13-5C2C-4FFB-AB0B-3904BAA4FEFF	0	1	Testing	cancer	10087	PRAD				
+TCGA-V1-A8WL-01Z-00-DX1.D8496440-4A64-405B-ADC7-4F8E91BBB439	0	1	Training	cancer	17380	PRAD				
+TCGA-V1-A8WN-01Z-00-DX1.BE5E60A2-FF72-421B-A356-7644493DC708	0	1	Training	cancer	18419	PRAD				
+TCGA-V1-A8WS-01Z-00-DX1.78D6CA57-E1DB-4583-8A71-676FE5819C73	0	1	Training	cancer	15250	PRAD				
+TCGA-V1-A8WV-01Z-00-DX1.1419FDEA-BA02-42C4-9FF0-6F1F284BC6F3	0	1	Training	cancer	15962	PRAD				
+TCGA-V1-A8WW-01Z-00-DX1.19E341EB-92C6-4E41-B35D-103FDD9E1C00	0	1	Training	cancer	17409	PRAD				
+TCGA-V1-A8X3-01Z-00-DX1.BFEC3A80-29BC-4E21-9A04-5AF53603313D	0	1	Training	cancer	25641	PRAD				
+TCGA-V1-A9O5-01Z-00-DX1.60716099-2E50-4D15-B9B4-A34F5B6BE3CC	0	1	Training	cancer	16480	PRAD				
+TCGA-V1-A9O7-01Z-00-DX1.FED3BDE1-B135-47B5-8B39-54F27C228804	0	1	Training	cancer	15452	PRAD				
+TCGA-V1-A9O9-01Z-00-DX1.64BAA5D4-8C59-4698-8FF9-D8FC156827A5	0	1	Training	cancer	19112	PRAD				
+TCGA-V1-A9OA-01Z-00-DX1.72156A18-EA88-4004-9644-1279CCE895B9	0	1	Training	cancer	15483	PRAD				
+TCGA-V1-A9OF-01Z-00-DX1.37ADF4EC-28AD-4924-91F3-E8C943E258D2	0	1	Training	cancer	15709	PRAD				
+TCGA-V1-A9OH-01Z-00-DX1.E4CD8354-A5F2-4582-9CED-F81F3AB6BD75	0	1	Training	cancer	19559	PRAD				
+TCGA-V1-A9OL-01Z-00-DX1.1E81143A-3C49-4A79-8800-1B63D4213B66	0	1	Training	cancer	11392	PRAD				
+TCGA-V1-A9OQ-01Z-00-DX1.6B57FA2E-B1D8-4CA4-B0E7-401A33ED93B4	0	1	Training	cancer	28385	PRAD				
+TCGA-V1-A9OT-01Z-00-DX1.079E9FCD-D174-4908-90ED-4236C57DD2A1	0	1	Training	cancer	16670	PRAD				
+TCGA-V1-A9OX-01Z-00-DX1.E4FD5D9C-6634-4410-943F-3F389141183E	0	1	Training	cancer	12518	PRAD				
+TCGA-V1-A9OY-01Z-00-DX1.95F6F791-F14D-4C88-8343-F0375D89D140	0	1	Training	cancer	13194	PRAD				
+TCGA-V1-A9Z7-01Z-00-DX1.25193852-0015-4D15-A0EB-50DAA2F83686	0	1	Training	cancer	16841	PRAD				
+TCGA-V1-A9Z8-01Z-00-DX1.13EC1D8E-5F3B-4BBC-AA35-DD4B0F60980F	0	1	Testing	cancer	30851	PRAD				
+TCGA-V1-A9Z9-01Z-00-DX1.CB27F8C0-FADF-4010-904D-125FE17AE8B3	0	1	Training	cancer	27147	PRAD				
+TCGA-V1-A9ZG-01Z-00-DX1.BF182FE0-43CB-451A-B8EF-9D2CE7BC744F	0	1	Training	cancer	21561	PRAD				
+TCGA-V1-A9ZI-01Z-00-DX1.66AC3D31-41CB-4CF8-907D-4B61D30DA2D4	0	1	Validation	cancer	9483	PRAD				
+TCGA-V1-A9ZK-01Z-00-DX1.516F849C-772B-4369-81D3-92DF8102E7F2	0	1	Training	cancer	20923	PRAD				
+TCGA-V1-A9ZR-01Z-00-DX1.09668B8E-0AFA-4252-ABF1-BA7BD5D301B6	0	1	Training	cancer	8983	PRAD				
+TCGA-VP-A872-01Z-00-DX1.F62D214B-BAC8-4A6B-81C1-427E8AA8F382	0	1	Training	cancer	30768	PRAD				
+TCGA-VP-A875-01Z-00-DX1.96476DFA-7CFE-4100-A791-E7415B1DC719	0	1	Training	cancer	19218	PRAD				
+TCGA-VP-A876-01Z-00-DX1.C7015749-A4D2-4FE2-8681-DBB839D0EC3B	0	1	Training	cancer	32822	PRAD				
+TCGA-VP-A878-01Z-00-DX1.9FED3449-AC9E-4C21-BCAF-4138CEB5E5C2	0	1	Training	cancer	22216	PRAD				
+TCGA-VP-A879-01Z-00-DX1.FC957319-7D9E-4480-B279-D42D5FFD2A4B	0	1	Training	cancer	10839	PRAD				
+TCGA-VP-A87B-01Z-00-DX1.E11AE7F4-676D-4A0E-A184-5BAE01ABD432	0	1	Training	cancer	9567	PRAD				
+TCGA-VP-A87C-01Z-00-DX1.6DD1B93C-250B-4FD2-9630-F5C0A554FE98	0	1	Training	cancer	23767	PRAD				
+TCGA-VP-A87D-01Z-00-DX1.AAABF812-D68A-48B5-89F3-3D7D109D4BE4	0	1	Training	cancer	24054	PRAD				
+TCGA-VP-A87E-01Z-00-DX1.E01A7C2F-087F-4AFB-9A8C-3092EC841423	0	1	Testing	cancer	23487	PRAD				
+TCGA-VP-A87H-01Z-00-DX1.AE5FAB92-3282-404D-BD0C-699746F7915E	0	1	Training	cancer	18517	PRAD				
+TCGA-VP-A87J-01Z-00-DX1.31A1E162-71C5-4F15-B9C5-AFAB41506F86	0	1	Training	cancer	21105	PRAD				
+TCGA-VP-A87K-01Z-00-DX1.A1BED19B-7C83-4B88-A869-B138713A2292	0	1	Training	cancer	11170	PRAD				
+TCGA-VP-AA1N-01Z-00-DX1.D052BFA0-B7AD-44E4-BCC8-A962960CCCBE	0	1	Training	cancer	13361	PRAD				
+TCGA-WW-A8ZI-01Z-00-DX1.D8EA0F9D-EF79-489E-9AB7-C07CBBF4AAC2	0	1	Validation	cancer	11959	PRAD				
+TCGA-WW-A8ZI-01Z-00-DX2.BE12DAC0-F2DD-486B-AD8F-EA3C68144895	0	1	Training	cancer	19243	PRAD				
+TCGA-WW-A8ZI-01Z-00-DX3.4F78311D-BB61-44B2-B5EB-34CFF26211E1	0	1	Training	cancer	13556	PRAD				
+TCGA-WW-A8ZI-01Z-00-DX4.19925B69-872C-4A20-AA9F-7D8A31DF02F9	0	1	Training	cancer	21452	PRAD				
+TCGA-WW-A8ZI-01Z-00-DX5.7A4D2C8E-F68E-4C22-8808-FBB9A634DB93	0	1	Training	cancer	11575	PRAD				
+TCGA-WW-A8ZI-01Z-00-DX6.3645EDB2-41D8-4B5F-9A4E-A11C1D354435	0	1	Testing	cancer	6324	PRAD				
+TCGA-WW-A8ZI-01Z-00-DX7.9194D7B4-3062-45D7-BC0C-3CA0FEA0A5A7	0	1	Training	cancer	12467	PRAD				
+TCGA-WW-A8ZI-01Z-00-DX8.4FF9463C-C78F-49BB-A073-B93B5722D705	0	1	Training	cancer	11950	PRAD				
+TCGA-X4-A8KQ-01Z-00-DX1.A9466A6A-9474-4F93-88EB-D21CC1CCD47C	0	1	Training	cancer	12426	PRAD				
+TCGA-X4-A8KQ-01Z-00-DX2.16F2F3D2-7673-40E0-9AE7-4C77403819EB	0	1	Validation	cancer	24258	PRAD				
+TCGA-X4-A8KQ-01Z-00-DX3.31ACC93B-288F-4278-8C1D-D0BC3806CD44	0	1	Training	cancer	29288	PRAD				
+TCGA-X4-A8KQ-01Z-00-DX4.5E255D3E-DBD1-43F6-828F-EC9792E6DBB4	0	1	Training	cancer	13570	PRAD				
+TCGA-X4-A8KQ-01Z-00-DX5.6E2CB3CF-F856-4C91-ADF8-739A179A5C8C	0	1	Testing	cancer	21351	PRAD				
+TCGA-X4-A8KQ-01Z-00-DX6.31684EB7-1659-4AEF-A5D9-8E53B921E75A	0	1	Validation	cancer	30693	PRAD				
+TCGA-X4-A8KQ-01Z-00-DX7.C8756796-ED65-47B2-A66E-C48A6CF345C1	0	1	Training	cancer	19671	PRAD				
+TCGA-X4-A8KQ-01Z-00-DX8.CB4EEC3A-9457-40AB-866A-D9C41FA48AC4	0	1	Training	cancer	14720	PRAD				
+TCGA-X4-A8KQ-01Z-00-DX9.2527CB7F-2878-4D99-B81D-4F66B178DFF7	0	1	Training	cancer	23880	PRAD				
+TCGA-X4-A8KS-01Z-00-DX1.590D57D8-3053-4C42-9216-C93DE8587C12	0	1	Training	cancer	14275	PRAD				
+TCGA-X4-A8KS-01Z-00-DX2.E7A0D551-4DF3-47B0-885A-181E798FC36B	0	1	Testing	cancer	14471	PRAD				
+TCGA-X4-A8KS-01Z-00-DX3.C0B3403B-1EE3-490D-B8F4-027818112DEA	0	1	Training	cancer	20726	PRAD				
+TCGA-X4-A8KS-01Z-00-DX4.34C5D87E-7598-49A7-B937-6CD2D7D64811	0	1	Training	cancer	10783	PRAD				
+TCGA-XA-A8JR-01Z-00-DX1.E31C544F-F56B-4331-8024-132BB6FA11E2	0	1	Training	cancer	8277	PRAD				
+TCGA-XJ-A83F-01Z-00-DX1.11A9B6FC-16AB-44F2-B93E-7806693D90F7	0	1	Validation	cancer	12742	PRAD				
+TCGA-XJ-A83G-01Z-00-DX1.2E6C26F6-4E7E-4CBE-A1E4-C33AA4F25390	0	1	Training	cancer	12332	PRAD				
+TCGA-XJ-A83H-01Z-00-DX1.D082B6C4-A54C-47D2-ACAB-E97A0D721236	0	1	Testing	cancer	11437	PRAD				
+TCGA-XJ-A9DI-01Z-00-DX1.0A4BD633-9872-45EC-981D-FCCAC8211F14	0	1	Training	cancer	10574	PRAD				
+TCGA-XJ-A9DK-01Z-00-DX1.C57FD583-7FE9-48A0-BBF5-D15BE7F2873E	0	1	Training	cancer	8936	PRAD				
+TCGA-XJ-A9DQ-01Z-00-DX1.8B133659-B177-4D12-A81E-4EDDACB3D05B	0	1	Training	cancer	20410	PRAD				
+TCGA-XJ-A9DX-01Z-00-DX1.00C51A57-AF79-446B-BD04-A6809DD8056C	0	1	Validation	cancer	19516	PRAD				
+TCGA-XK-AAIR-01Z-00-DX1.FDE3AE0A-828C-494F-957D-3FCAD7D8CE4A	0	1	Training	cancer	3409	PRAD				
+TCGA-XK-AAIV-01Z-00-DX1.50BEF025-FAD6-404F-9385-D58C97FC03CC	0	1	Training	cancer	6380	PRAD				
+TCGA-XK-AAIW-01Z-00-DX1.31B98849-4AA9-4AC1-A697-A0C4165976B5	0	1	Training	cancer	5769	PRAD				
+TCGA-XK-AAJ3-01Z-00-DX1.48C36FDF-232A-49BC-AAB5-4B8BFB215743	0	1	Training	cancer	4216	PRAD				
+TCGA-XK-AAJA-01Z-00-DX1.2EE956EF-5DD0-4F42-BAA2-BD375D38E289	0	1	Training	cancer	6481	PRAD				
+TCGA-XK-AAJP-01Z-00-DX1.D61D88E0-5514-46C0-A197-8DC04A47A82D	0	1	Training	cancer	3287	PRAD				
+TCGA-XK-AAJR-01Z-00-DX1.4B74631F-EFCB-48AB-93EA-21BA74103F30	0	1	Training	cancer	4872	PRAD				
+TCGA-XK-AAJT-01Z-00-DX1.0ADE397E-A876-4D29-87DD-3B203CC00136	0	1	Training	cancer	2459	PRAD				
+TCGA-XK-AAJU-01Z-00-DX1.7567CFBB-B292-48C7-A8BF-64C8AA344C9B	0	1	Training	cancer	14924	PRAD				
+TCGA-XK-AAK1-01Z-00-DX1.5354527B-905C-4F39-B469-3A64D0BC56A2	0	1	Training	cancer	1351	PRAD				
+TCGA-XQ-A8TA-01Z-00-DX1.D1346DCD-E0CC-4914-967E-49B4E901836C	0	1	Training	cancer	41551	PRAD				
+TCGA-XQ-A8TA-01Z-00-DX2.72FEBBA8-FCE5-4A41-BA75-E528918DDBBD	0	1	Training	cancer	20046	PRAD				
+TCGA-XQ-A8TB-01Z-00-DX1.79B47326-1EA9-4892-B5D0-3ACE78FB6E1B	0	1	Validation	cancer	21847	PRAD				
+TCGA-Y6-A8TL-01Z-00-DX1.756427EA-E1A0-49CA-8F75-7E1D875F142F	0	1	Training	cancer	6254	PRAD				
+TCGA-Y6-A8TL-01Z-00-DX2.61B3C7FE-09DD-4FA7-8C73-BAE974F3DEF4	0	1	Testing	cancer	6907	PRAD				
+TCGA-Y6-A8TL-01Z-00-DX3.5E46977F-4144-486B-8955-717A833291D7	0	1	Training	cancer	16735	PRAD				
+TCGA-Y6-A8TL-01Z-00-DX4.06A0D9F3-FCBC-42D1-8CF0-2FAAAADC0BAC	0	1	Training	cancer	15880	PRAD				
+TCGA-Y6-A8TL-01Z-00-DX5.C3FD0E07-99D5-4786-9CFC-01B8FC5AC4E4	0	1	Training	cancer	11374	PRAD				
+TCGA-Y6-A9XI-01Z-00-DX1.BCEC7405-546D-4CF3-90F3-9620C0A74B63	0	1	Training	cancer	11412	PRAD				
+TCGA-Y6-A9XI-01Z-00-DX2.43D8478F-EE66-414A-81B4-401AF1D50246	0	1	Training	cancer	9355	PRAD				
+TCGA-Y6-A9XI-01Z-00-DX3.167452BB-33BA-4C13-9795-371CEAA8527D	0	1	Training	cancer	8911	PRAD				
+TCGA-Y6-A9XI-01Z-00-DX4.46354624-5C2E-4E43-A73D-FC530D90068D	0	1	Training	cancer	18631	PRAD				
+TCGA-Y6-A9XI-01Z-00-DX5.C484E378-EF4C-4F91-ACC0-53FFC48F166F	0	1	Training	cancer	19007	PRAD				
+TCGA-Y6-A9XI-01Z-00-DX6.1AA896B6-F5CA-4394-BDC0-7B0B9686854F	0	1	Training	cancer	15585	PRAD				
+TCGA-YL-A8HJ-01Z-00-DX1.7C6FAED0-CD7C-4EC5-BEB0-5FF40E1089C6	0	1	Training	cancer	13932	PRAD				
+TCGA-YL-A8HK-01Z-00-DX1.9A095D1F-A8CA-4BE4-9B42-83BC45FE54D7	0	1	Testing	cancer	20734	PRAD				
+TCGA-YL-A8HL-01Z-00-DX1.B3D15BCD-20BE-4ACF-8837-B766FD9893CC	0	1	Training	cancer	21550	PRAD				
+TCGA-YL-A8HM-01Z-00-DX1.FE98403B-ABE4-4E5E-B036-FD590741FB11	0	1	Training	cancer	10619	PRAD				
+TCGA-YL-A8HO-01Z-00-DX1.5ECDCA17-3ED8-49CD-89AC-A31C7F0E6FA9	0	1	Validation	cancer	22026	PRAD				
+TCGA-YL-A8S8-01Z-00-DX1.54845009-AA3A-4507-9FB6-5C1D11174997	0	1	Training	cancer	21558	PRAD				
+TCGA-YL-A8S9-01Z-00-DX1.AFA8D391-BD8D-4A68-B779-7C10C2977DAC	0	1	Training	cancer	10718	PRAD				
+TCGA-YL-A8SA-01Z-00-DX1.B246D547-9875-42DB-8BD9-206C449EF089	0	1	Training	cancer	19286	PRAD				
+TCGA-YL-A8SB-01Z-00-DX1.6E3A9961-7A7E-456F-B703-4920FCC79425	0	1	Training	cancer	20396	PRAD				
+TCGA-YL-A8SC-01Z-00-DX1.B8CD6404-5586-44B1-A7AF-B7054BFA68B3	0	1	Testing	cancer	17256	PRAD				
+TCGA-YL-A8SF-01Z-00-DX1.CD189160-0B4D-4450-87DD-9877409E11CA	0	1	Training	cancer	27318	PRAD				
+TCGA-YL-A8SH-01Z-00-DX1.11EC242B-C4D2-46E3-9E8F-3BA5A508D046	0	1	Training	cancer	15770	PRAD				
+TCGA-YL-A8SH-01Z-00-DX2.2B25B4BE-0236-44E4-A04E-498C45AEA23B	0	1	Training	cancer	19034	PRAD				
+TCGA-YL-A8SH-01Z-00-DX3.5E1F7D7F-1081-4EBF-A924-CDDDBF838CE5	0	1	Training	cancer	15586	PRAD				
+TCGA-YL-A8SH-01Z-00-DX4.3270B417-4F55-464B-9D87-3A1274062429	0	1	Training	cancer	15418	PRAD				
+TCGA-YL-A8SI-01Z-00-DX1.35E5FB1A-9AAC-4942-892B-E9D80F6BDA23	0	1	Training	cancer	11818	PRAD				
+TCGA-YL-A8SI-01Z-00-DX2.5B7B6A5E-7683-47AF-9070-8994B40A325C	0	1	Training	cancer	13561	PRAD				
+TCGA-YL-A8SI-01Z-00-DX3.C8A7B059-B474-4465-92AA-2F8D99745206	0	1	Training	cancer	16176	PRAD				
+TCGA-YL-A8SJ-01Z-00-DX1.FE930A8E-20F9-4D8D-9D98-03D2BB58927A	0	1	Training	cancer	23312	PRAD				
+TCGA-YL-A8SJ-01Z-00-DX2.36E46E11-79CA-4356-B68F-F387219B3D16	0	1	Training	cancer	20791	PRAD				
+TCGA-YL-A8SJ-01Z-00-DX3.C3493DD6-8AB2-42D2-A9A3-A155324D2735	0	1	Training	cancer	16403	PRAD				
+TCGA-YL-A8SJ-01Z-00-DX4.331994CE-8283-4A45-8670-0015B123A336	0	1	Training	cancer	18706	PRAD				
+TCGA-YL-A8SK-01Z-00-DX1.806C30FC-7C27-46A5-8EF7-BBCC5D8738DC	0	1	Training	cancer	9818	PRAD				
+TCGA-YL-A8SK-01Z-00-DX2.AFB7A0C8-33A5-4D5F-AA0F-428E79FD03F6	0	1	Validation	cancer	15121	PRAD				
+TCGA-YL-A8SK-01Z-00-DX3.6DB3959A-555D-433E-94D2-58E7C37CA01B	0	1	Training	cancer	14612	PRAD				
+TCGA-YL-A8SK-01Z-00-DX4.E81BAE2E-4003-40C6-810D-5E3B600C4E05	0	1	Training	cancer	15749	PRAD				
+TCGA-YL-A8SL-01Z-00-DX1.6758D124-1154-4D76-8569-72A1C148F64C	0	1	Training	cancer	15827	PRAD				
+TCGA-YL-A8SL-01Z-00-DX2.F64D1539-E590-4B51-96B4-1F95CAE6E33A	0	1	Training	cancer	22116	PRAD				
+TCGA-YL-A8SL-01Z-00-DX3.D85D40A5-172E-4A33-97BE-54EF0FC01A75	0	1	Training	cancer	18398	PRAD				
+TCGA-YL-A8SL-01Z-00-DX4.EBF80535-B360-4F82-BBC2-C9092D1E23FC	0	1	Validation	cancer	21730	PRAD				
+TCGA-YL-A8SO-01Z-00-DX1.88A5DA1C-0C10-471D-8328-F99106923532	0	1	Training	cancer	22516	PRAD				
+TCGA-YL-A8SP-01Z-00-DX1.4F1DBA34-DA6D-4DBA-B765-6720A6DDAA21	0	1	Testing	cancer	33151	PRAD				
+TCGA-YL-A8SQ-01Z-00-DX1.0DFEF9A0-9C25-46F9-8EB4-96844346F236	0	1	Training	cancer	16347	PRAD				
+TCGA-YL-A8SR-01Z-00-DX1.0F54981A-9952-4CC8-BDC3-4EDA16739F22	0	1	Training	cancer	17029	PRAD				
+TCGA-YL-A9WH-01Z-00-DX1.7240AB29-F661-4456-A68D-B0FF40F553B8	0	1	Testing	cancer	18466	PRAD				
+TCGA-YL-A9WI-01Z-00-DX1.7BEF88F1-9093-41C0-834C-7DD4A332455E	0	1	Training	cancer	14984	PRAD				
+TCGA-YL-A9WI-01Z-00-DX2.33951B3A-6591-471C-9F4F-EAAEF761CBEE	0	1	Training	cancer	22479	PRAD				
+TCGA-YL-A9WI-01Z-00-DX3.51D0394E-FB44-4878-B761-9460D3833207	0	1	Validation	cancer	20018	PRAD				
+TCGA-YL-A9WI-01Z-00-DX4.DD0313AF-7339-45F1-B3CF-AE9C20679E7F	0	1	Testing	cancer	18025	PRAD				
+TCGA-YL-A9WJ-01Z-00-DX1.ECE31D79-8A8E-45DB-8BC4-97B303D38B1B	0	1	Training	cancer	14969	PRAD				
+TCGA-YL-A9WK-01Z-00-DX1.8541045E-7FD4-4E74-BA15-9A0F57AF6BBA	0	1	Training	cancer	37302	PRAD				
+TCGA-YL-A9WL-01Z-00-DX1.4EE10C9A-18EA-4DB0-BE29-06F6A75FE5A0	0	1	Training	cancer	12247	PRAD				
+TCGA-YL-A9WX-01Z-00-DX1.20B40B9A-C210-419D-B9A2-391DC92D9B7A	0	1	Training	cancer	8918	PRAD				
+TCGA-YL-A9WY-01Z-00-DX1.16415C29-1D79-4560-8F49-633F37F2804E	0	1	Training	cancer	20832	PRAD				
